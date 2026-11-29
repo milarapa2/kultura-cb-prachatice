@@ -1,0 +1,306 @@
+{
+ "date": "2026-11-29",
+ "checked_at": "2026-11-29T07:33:42+01:00",
+ "sources": [
+  {
+   "name": "Českobudějovický advent",
+   "url": "https://ceskobudejovickyadvent.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/program",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/",
+   "status": "ok"
+  },
+  {
+   "name": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0",
+   "status": "ok"
+  },
+  {
+   "name": "Turistický kalendář budejce.cz",
+   "url": "https://www.budejce.cz/kalendar",
+   "status": "ok"
+  },
+  {
+   "name": "DK Metropol",
+   "url": "https://www.metropolcb.cz/program-colosseum.html",
+   "status": "ok"
+  },
+  {
+   "name": "Divadlo u Kapličky",
+   "url": "https://divadloukaplicky.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "Horká vana – veřejné kalendáře",
+   "url": "https://horkavanacb.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "GoOut České Budějovice",
+   "url": "https://goout.net/cs/ceske-budejovice/akce/lezdyvlkk/",
+   "status": "ok"
+  },
+  {
+   "name": "GoOut Prachatice",
+   "url": "https://goout.net/cs/prachatice/akce/lezwmynkk/",
+   "status": "ok"
+  },
+  {
+   "name": "InBudějovice",
+   "url": "https://www.inbudejovice.cz/kalendar-akci",
+   "status": "unavailable"
+  },
+  {
+   "name": "ICM České Budějovice – týdenní přehled",
+   "url": "https://www.icmcb.cz/",
+   "status": "stale"
+  },
+  {
+   "name": "Budějcké akce",
+   "url": "https://www.budejckeakce.cz/kultura/",
+   "status": "unavailable"
+  },
+  {
+   "name": "Městský kalendář Prachatice API",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-11-29&end_date=2026-11-29%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatický zpravodaj",
+   "url": "https://visit.prachatice.eu/",
+   "status": "unavailable"
+  }
+ ],
+ "events": [
+  {
+   "kind": "Divadlo",
+   "time": "10:00",
+   "title": "Pohádka Dva klíče",
+   "venue": "Adventní náměstí, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/pohadka-dva-klice/"
+  },
+  {
+   "kind": "Akce",
+   "time": "13:00",
+   "title": "Úsvit – lidové písně a tance",
+   "venue": "Adventní náměstí, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/usvit/"
+  },
+  {
+   "kind": "Film",
+   "time": "13:40",
+   "title": "Hexe: Magický svět",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "14:00",
+   "title": "Tajemství džungle",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "kind": "Akce",
+   "time": "15:00",
+   "title": "Radost – folklórní soubor",
+   "venue": "Adventní náměstí, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/radost/"
+  },
+  {
+   "kind": "Akce",
+   "time": "15:00",
+   "title": "Vánoce ve vile",
+   "venue": "Hardtmuthova vila, U Zimního stadionu 1",
+   "url": "https://www.budejce.cz/kalendar/1334348980-vanoce-ve-vile"
+  },
+  {
+   "kind": "Film",
+   "time": "15:45",
+   "title": "Něco jako rodina",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "15:45",
+   "title": "V hlavě",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "kind": "Akce",
+   "time": "16:30",
+   "title": "Animační dílna – Festival Malé oči",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "17:00",
+   "title": "Jméno",
+   "venue": "Jihočeské divadlo – Budova JD",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2504-jmeno"
+  },
+  {
+   "kind": "Film",
+   "time": "17:40",
+   "title": "Já, Rocky",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Akce",
+   "time": "18:00",
+   "title": "Marotha a hosté – vánoční písně",
+   "venue": "Adventní náměstí, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/marotha-a-hoste/"
+  },
+  {
+   "kind": "Film",
+   "time": "18:00",
+   "title": "Tiché vody",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "kind": "Akce",
+   "time": "18:30",
+   "title": "Filmové a adventní melodie",
+   "venue": "DK Metropol – malá scéna",
+   "url": "https://goout.net/cs/filmove-a-adventni-melodie/szumsgy/"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:00",
+   "title": "Rozsvícení I. adventní svíce – světelná show",
+   "venue": "Adventní náměstí, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/rozsviceni-i-adventni-svice/"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "LiStOVáNí / Deník lehký holky",
+   "venue": "Jihočeské divadlo – Na Půdě",
+   "url": "https://www.jihoceskedivadlo.cz/porad/3189-listovani-denik-lehky-holky"
+  },
+  {
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Tiché vody",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "kind": "Film",
+   "time": "20:10",
+   "title": "Comédie-Française",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "20:30",
+   "title": "LiStOVáNí / Deník lehký holky",
+   "venue": "Jihočeské divadlo – Na Půdě",
+   "url": "https://www.jihoceskedivadlo.cz/porad/3189-listovani-denik-lehky-holky"
+  },
+  {
+   "kind": "Akce",
+   "time": "",
+   "title": "Advent v Jihočeském muzeu: Nám, nám narodil se",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.budejce.cz/kalendar/1336716915-advent-v-jihoceskem-muzeu"
+  },
+  {
+   "kind": "Akce",
+   "time": "",
+   "title": "RETROGAMING",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.budejce.cz/kalendar/1313918875-retrogaming"
+  }
+ ],
+ "prachatice_events": [
+  {
+   "kind": "Akce",
+   "time": "14:00",
+   "title": "Prachatický advent – 1. adventní neděle",
+   "venue": "Velké náměstí",
+   "url": "https://visit.prachatice.eu/udalost/prachaticky-advent-1-adventni-nedele/"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:00",
+   "title": "Adventní koncert",
+   "venue": "Kostel sv. Jakuba",
+   "url": "https://visit.prachatice.eu/udalost/adventni-koncert/"
+  }
+ ],
+ "weekend_events": [],
+ "limitations": [
+  "Úplnost kulturního programu nelze zaručit; některé programy neuvádějí všechny akce.",
+  "InBudějovice: oficiální kalendář přesměrovává na úvodní stránku; vložený Guidle neposkytl spolehlivě ověřené dnešní události.",
+  "ICM: nepodařilo se ověřit aktuální týdenní přehled; Budějcké akce neposkytly spolehlivě datované konkrétní položky.",
+  "Adventní Černá věž: pořadatel vyžaduje dnešní potvrzení konání až mezi 10:00–12:00; prohlídky proto zatím nejsou zahrnuty.",
+  "Prachatice: chybí měsíční podklad nebo je neplatný (prachatice-2026-11.json: FileNotFoundError).",
+  "Víkend: dnes je neděle; víkendový doplněk se připravuje pouze ve středu až pátek."
+ ],
+ "news": [
+  {
+   "headline": "Ukrajina objednala švédské radary Giraffe 1X pro posílení protivzdušné obrany.",
+   "fact": "Výrobce Saab 28. listopadu oznámil podepsanou smlouvu s ukrajinským ministerstvem obrany za 450 milionů eur; dodávky plánuje během roku 2027. Mobilní radary jsou určené k vyhledávání a sledování letadel, střel a dronů.",
+   "impact": "Dodávka by mohla během příštích tří let zlepšit včasné varování před vzdušnými útoky na Ukrajině a účinnost její obrany. Skutečný přínos závisí na dodržení termínu, nasazení i součinnosti s dalšími obrannými prostředky; kontrakt sám nezaručuje ochranu obyvatel.",
+   "source_url": "https://www.saab.com/newsroom/press-releases/2026/saab-receives-order-from-ukraine-for-giraffe-1x"
+  }
+ ],
+ "ai_news": [
+  {
+   "source": "Simon Willison",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "date": "2026-11-28T18:45:40+01:00",
+   "title_cs": "Ilustrace z AI vytvářené kódem jsou užitečnější než obrázky ze specializovaných obrazových modelů"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "datasette-charts-pie 0.1a0",
+   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+   "date": "2026-11-28T07:28:23+01:00",
+   "title_cs": "datasette-charts-pie 0.1a0"
+  }
+ ],
+ "money": {
+  "cnb_date": "27.11.2026",
+  "eur": "24,435",
+  "ono_valid": "25.11.2026",
+  "ono": [
+   {
+    "name": "Dolní Dvořiště - ONO I",
+    "n95": "35,90",
+    "diesel": "40,50"
+   },
+   {
+    "name": "Jindřichův Hradec",
+    "n95": "35,90",
+    "diesel": "40,50"
+   },
+   {
+    "name": "Planá nad Lužnicí",
+    "n95": "35,90",
+    "diesel": "40,50"
+   },
+   {
+    "name": "Podolí u Písku",
+    "n95": "35,90",
+    "diesel": "40,50"
+   }
+  ]
+ }
+}
