@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-01",
+ "checked_at": "2026-12-01T07:30:32+01:00",
+ "sources": [
+  {
+   "name": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/program",
+   "status": "ok"
+  },
+  {
+   "name": "DK Metropol",
+   "url": "https://www.metropolcb.cz/program-colosseum.html",
+   "status": "ok"
+  },
+  {
+   "name": "Divadlo u Kapličky",
+   "url": "https://divadloukaplicky.cz/program/",
+   "status": "stale"
+  },
+  {
+   "name": "Horká vana",
+   "url": "https://horkavanacb.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské muzeum",
+   "url": "https://www.muzeumcb.cz/jihoceske-muzeum/",
+   "status": "ok"
+  },
+  {
+   "name": "Turistický kalendář ČB",
+   "url": "https://www.budejce.cz/kalendar",
+   "status": "ok"
+  },
+  {
+   "name": "InBudějovice",
+   "url": "https://www.inbudejovice.cz/kalendar-akci",
+   "status": "unavailable"
+  },
+  {
+   "name": "ICM České Budějovice",
+   "url": "https://www.icmcb.cz/",
+   "status": "unavailable"
+  },
+  {
+   "name": "Budějcké akce",
+   "url": "https://budejckeakce.cz/",
+   "status": "unavailable"
+  },
+  {
+   "name": "GoOut České Budějovice",
+   "url": "https://goout.net/cs/ceske-budejovice/akce/lezdyvlkk/",
+   "status": "ok"
+  },
+  {
+   "name": "Městský kalendář Prachatice API",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-12-01&end_date=2026-12-01%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatický zpravodaj",
+   "url": "https://visit.prachatice.eu/",
+   "status": "unavailable"
+  }
+ ],
+ "events": [
+  {
+   "kind": "Akce",
+   "time": "",
+   "title": "Českobudějovický advent",
+   "venue": "Náměstí Přemysla Otakara II., České Budějovice",
+   "url": "https://www.budejce.cz/kalendar/1160833579-ceskobudejovicky-advent"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Nám, nám narodil se (vánoční výstava)",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/nam-nam-narodil-se-vanocni-vystava-a-doprovodny-program.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "RETROGAMING | Počátky osobních počítačů u nás",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/retrogaming-pocatky-osobnich-pocitacu-u-nas.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Očima, srdcem, rukama",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/ocima-srdcem-rukama.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Hřibovité houby v jižních Čechách",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/hribovite-houby-v-jiznich-cechach.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Doplňky krásy a elegance",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/doplnky-krasy-a-elegance.html"
+  },
+  {
+   "kind": "Film",
+   "time": "15:35",
+   "title": "Něco jako rodina",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Akce",
+   "time": "16:00",
+   "title": "Prohlídka Kendeho vily – Milan Binder",
+   "venue": "Kendeho vila, Otakarova 9",
+   "url": "https://www.budejce.cz/kalendar/1175667711-prohlidka-kendeho-vily-milan-binder"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "17:00",
+   "title": "Ježíšek Superstar",
+   "venue": "Malé divadlo, České Budějovice",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2702-jezisek-superstar"
+  },
+  {
+   "kind": "Film",
+   "time": "17:00",
+   "title": "Máma a Táta jsou Boží",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "kind": "Film",
+   "time": "17:30",
+   "title": "Já, Rocky",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "Do ložnice vstupujte jednotlivě",
+   "venue": "DK Metropol, Divadelní sál",
+   "url": "https://metropolcb.cz/program/divadelni-predstaveni/r-cooney-j-chapman-do-loznice-vstupujte-jednotlive/1877/"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:00",
+   "title": "Musica Florea: Z chrámových výšin",
+   "venue": "Kostel Obětování Panny Marie, Piaristické náměstí",
+   "url": "https://www.budejce.cz/kalendar/1334065108-musica-florea-z-chramovych-vysin"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:30",
+   "title": "Filmový kvíz",
+   "venue": "Biograf Kotva, kavárna",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:30",
+   "title": "Pavel Svoboda: Kyrgyzstán, Tádžikistán a Kazachstán – nové cesty",
+   "venue": "Biograf Kotva, kinosál",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "19:30",
+   "title": "Směšná temnota",
+   "venue": "Jihočeské divadlo, České Budějovice",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2809-smesna-temnota"
+  },
+  {
+   "kind": "Film",
+   "time": "20:00",
+   "title": "De Gaulle 2: Svoboda",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  }
+ ],
+ "prachatice_events": [
+  {
+   "kind": "Akce",
+   "time": "15:00",
+   "title": "Zpívání vánočních koled",
+   "venue": "Gymnázium Prachatice",
+   "url": "https://visit.prachatice.eu/udalost/zpivani-vanocnich-koled-2/"
+  },
+  {
+   "kind": "Akce",
+   "time": "16:00",
+   "title": "Když dítě neposlouchá: Jak ustát vzdor, emoce a nastavovat hranice s klidem",
+   "venue": "Rodinné centrum Sluníčko",
+   "url": "https://visit.prachatice.eu/udalost/kdyz-dite-neposloucha-jak-ustat-vzdor-emoce-a-nastavovat-hranice-s-klidem/"
+  },
+  {
+   "kind": "Film",
+   "time": "18:00",
+   "title": "Ebenezer: Vánoční koleda",
+   "venue": "Kino Národka",
+   "url": "https://visit.prachatice.eu/udalost/ebenezer-vanocni-koleda/"
+  }
+ ],
+ "weekend_events": [],
+ "limitations": [
+  "České Budějovice: pokrytí nemusí být úplné; InBudějovice nepřinesly ověřitelný kalendář, ICM nebylo dostupné a Budějcké akce neposkytly ověřitelný dnešní detail.",
+  "Divadlo u Kapličky má zastaralý program z roku 2023.",
+  "Výstava Sudety dnes v Metropolu byla vynechána, neboť se nepodařilo potvrdit dnešní otevírací dobu Galerie Nahoře.",
+  "Prachatice: chybí měsíční podklad nebo je neplatný (prachatice-2026-12.json: FileNotFoundError)."
+ ],
+ "news": [
+  {
+   "headline": "Estonsko uzavřelo silniční přechody s Ruskem nejméně na půl roku.",
+   "fact": "Podle reportáže Reuters se přechod v Narvě uzavřel 30. listopadu večer; estonská vláda rozhodla o pozastavení provozu na všech svých silničních přechodech s Ruskem od 1. prosince a o přezkumu opatření po šesti měsících. Vláda krok zdůvodňuje bezpečností a útoky na estonské obranné firmy, které připisuje ruským službám; Moskva obvinění popírá.",
+   "impact": "Jde o konkrétní bezpečnostní omezení na vnější hranici EU, které může ovlivnit pohyb lidí a další evropská opatření vůči Rusku. Není prokázáno, že se podobné uzavírání rozšíří ani že se zvýší přímé ohrožení ČR.",
+   "source_url": "https://www.reuters.com/world/europe/families-divided-estonia-shuts-border-with-russia-2026-11-30/"
+  }
+ ],
+ "ai_news": [
+  {
+   "source": "Simon Willison",
+   "title": "Week Progress",
+   "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+   "date": "2026-11-30T20:57:27+01:00",
+   "title_cs": "Pokrok týdne"
+  },
+  {
+   "source": "Interconnects",
+   "title": "My recent talks on the state of post-training & open models",
+   "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+   "date": "2026-11-30T15:15:28+01:00",
+   "title_cs": "Moje nedávné přednášky o stavu post-trainingu a otevřených modelů"
+  },
+  {
+   "source": "Import AI",
+   "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+   "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+   "date": "2026-11-30T14:31:36+01:00",
+   "title_cs": "Import AI 483: Samoopravné datacentrum Googlu, autonomní elektrotechnika a AI a vědecká metoda"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "date": "2026-11-30T09:00:00+01:00",
+   "title_cs": "Netomi otevírá firmám agentní web"
+  },
+  {
+   "source": "METR",
+   "title": "Measuring AI Uplift on a Fixed Research Task",
+   "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
+   "date": "2026-11-30T09:00:00+01:00",
+   "title_cs": "Jak měřit přínos AI na pevně daném výzkumném úkolu"
+  },
+  {
+   "source": "OpenAI",
+   "title": "People must remain in control of the future",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "date": "2026-11-30T01:00:00+01:00",
+   "title_cs": "Budoucnost musí zůstat v rukou lidí"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "date": "2026-11-30T00:58:09+01:00",
+   "title_cs": "Lenny's Podcast: Programování je vyřešené. Co teď? – Simon Willison"
+  }
+ ],
+ "money": {
+  "cnb_date": "30.11.2026",
+  "eur": "24,410",
+  "ono_valid": "25.11.2026",
+  "ono": [
+   {
+    "name": "Dolní Dvořiště - ONO I",
+    "n95": "35,90",
+    "diesel": "40,50"
+   },
+   {
+    "name": "Jindřichův Hradec",
+    "n95": "35,90",
+    "diesel": "40,50"
+   },
+   {
+    "name": "Planá nad Lužnicí",
+    "n95": "35,90",
+    "diesel": "40,50"
+   },
+   {
+    "name": "Podolí u Písku",
+    "n95": "35,90",
+    "diesel": "40,50"
+   }
+  ]
+ }
+}
