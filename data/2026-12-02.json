@@ -455,6 +455,20 @@
  ],
  "ai_news": [
   {
+   "source": "Interconnects",
+   "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+   "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+   "date": "2026-12-02T20:56:47+01:00",
+   "title_cs": "Podcast #21: Model Ergo od Amazonu, stav náskoku USA před Čínou, eskalace geopolitiky a predikce RSI pro rok 2027"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "date": "2026-12-02T01:00:00+01:00",
+   "title_cs": "Tečky v ChatGPT pro více lidí"
+  },
+  {
    "source": "Simon Willison",
    "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
    "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
@@ -467,20 +481,6 @@
    "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
    "date": "2026-12-02T00:08:10+01:00",
    "title_cs": "datasette 1.0a46"
-  },
-  {
-   "source": "Google DeepMind",
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "date": "2026-12-01T18:01:46+01:00",
-   "title_cs": "CellGemma: Předpovídání reakcí buněk má pomoci urychlit výzkum rakoviny"
-  },
-  {
-   "source": "Google DeepMind",
-   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "date": "2026-12-01T17:58:29+01:00",
-   "title_cs": "Přesné zpracování vědeckých dat a ověřování citací s Google Antigravity"
   },
   {
    "source": "OpenAI",
@@ -512,8 +512,8 @@
   }
  ],
  "money": {
-  "cnb_date": "01.12.2026",
-  "eur": "24,360",
+  "cnb_date": "02.12.2026",
+  "eur": "24,335",
   "ono_valid": "25.11.2026",
   "ono": [
    {
