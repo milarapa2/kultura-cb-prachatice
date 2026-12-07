@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-07",
+ "checked_at": "2026-12-07T07:33:55+01:00",
+ "sources": [
+  {
+   "name": "Jihočeské divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/program",
+   "status": "ok"
+  },
+  {
+   "name": "DK Metropol",
+   "url": "https://www.metropolcb.cz/program-colosseum.html",
+   "status": "ok"
+  },
+  {
+   "name": "Kino Kafé 7 – renderovaný detailní seznam",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-07&blok=1",
+   "status": "ok"
+  },
+  {
+   "name": "Horká vana – veřejný iCalendar Kvízovana",
+   "url": "https://horkavanacb.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "Českobudějovický advent",
+   "url": "https://ceskobudejovickyadvent.cz/events/2026-12-07/",
+   "status": "ok"
+  },
+  {
+   "name": "Turistický kalendář České Budějovice",
+   "url": "https://www.budejce.cz/kalendar",
+   "status": "ok"
+  },
+  {
+   "name": "Kavárna Vlnna",
+   "url": "https://www.kavarna-vlnna.cz/akce/",
+   "status": "ok"
+  },
+  {
+   "name": "Divadlo u Kapličky",
+   "url": "https://divadloukaplicky.cz/program/",
+   "status": "stale"
+  },
+  {
+   "name": "InBudějovice",
+   "url": "https://www.inbudejovice.cz/kalendar-akci",
+   "status": "unavailable"
+  },
+  {
+   "name": "Budějcké akce",
+   "url": "https://budejckeakce.cz/",
+   "status": "stale"
+  },
+  {
+   "name": "ICM České Budějovice – týdenní přehled",
+   "url": "https://www.icmcb.cz/",
+   "status": "unavailable"
+  },
+  {
+   "name": "GoOut České Budějovice",
+   "url": "https://goout.net/cs/ceske-budejovice/akce/lezdyvlkk/",
+   "status": "ok"
+  },
+  {
+   "name": "Městský kalendář Prachatice API",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-12-07&end_date=2026-12-07%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatický zpravodaj",
+   "url": "https://visit.prachatice.eu/",
+   "status": "unavailable"
+  }
+ ],
+ "events": [
+  {
+   "kind": "Akce",
+   "time": "",
+   "title": "Českobudějovický advent – vánoční trh",
+   "venue": "Náměstí Přemysla Otakara II., České Budějovice",
+   "url": "https://www.budejce.cz/kalendar/1160833579-ceskobudejovicky-advent"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "10:30",
+   "title": "Malý Mozart",
+   "venue": "Jihočeské divadlo – Na Půdě",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2611-maly-mozart"
+  },
+  {
+   "kind": "Film",
+   "time": "14:30",
+   "title": "Znovu vstaň",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-07&blok=1"
+  },
+  {
+   "kind": "Film",
+   "time": "15:50",
+   "title": "Dobré vibrace",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Akce",
+   "time": "17:00",
+   "title": "Martin Loew: Japonsko",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-07&blok=1"
+  },
+  {
+   "kind": "Film",
+   "time": "17:35",
+   "title": "Něco jako rodina",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "18:00",
+   "title": "Malý Mozart",
+   "venue": "Jihočeské divadlo – Na Půdě",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2611-maly-mozart"
+  },
+  {
+   "kind": "Akce",
+   "time": "18:00",
+   "title": "Když století městem proletí – Milan Binder",
+   "venue": "Kavárna Vlnna, České Budějovice",
+   "url": "https://www.kavarna-vlnna.cz/akce/"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "Zavolejte Jeevese – derniéra",
+   "venue": "Jihočeské divadlo – Budova JD",
+   "url": "https://www.jihoceskedivadlo.cz/porad/1868-zavolejte-jeevese"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "W. Russel – Hodiny s Ritou",
+   "venue": "DK Metropol – Malá scéna",
+   "url": "https://www.metropolcb.cz/program/veskere-akce/w-russel-hodiny-s-ritou-prelozeno-ze-14-9-2026/2395/"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:00",
+   "title": "TOMEŠOU: The best of Pavel Tomeš",
+   "venue": "DK Metropol – Divadelní sál",
+   "url": "https://www.metropolcb.cz/program/veskere-akce/tomesou-the-best-of-pavel-tomes-stand-up-special/2358/"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:00",
+   "title": "Hospodský kvíz – pondělky",
+   "venue": "Horká vana, Česká 222/7, České Budějovice",
+   "url": "https://horkavanacb.cz/program/"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:30",
+   "title": "Arménie – cestovatelská přednáška Dalibora Kalčíka",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Zběsilost v srdci",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-07&blok=1"
+  }
+ ],
+ "prachatice_events": [
+  {
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "Jedna země, dva národy: Příběh izraelsko-palestinského konfliktu",
+   "venue": "Komunitní centrum na půdě",
+   "url": "https://visit.prachatice.eu/udalost/jedna-zeme-dva-narody-pribeh-izraelsko-palestinskeho-konfliktu/"
+  },
+  {
+   "kind": "Akce",
+   "time": "16:00",
+   "title": "Volby skončily. Co dál? Izrael a budoucnost vztahů s Palestinci",
+   "venue": "Komunitní centrum na půdě",
+   "url": "https://visit.prachatice.eu/udalost/volby-skoncily-co-dal-izrael-a-budoucnost-vztahu-s-palestinci/"
+  },
+  {
+   "kind": "Akce",
+   "time": "17:00",
+   "title": "Adventní podvečery 2026",
+   "venue": "Velké náměstí",
+   "url": "https://visit.prachatice.eu/udalost/adventni-podvecery-2026/"
+  },
+  {
+   "kind": "Akce",
+   "time": "17:00",
+   "title": "Z ticha vděčnosti",
+   "venue": "Centrum Naomi",
+   "url": "https://visit.prachatice.eu/udalost/z-ticha-vdecnosti/"
+  }
+ ],
+ "weekend_events": [],
+ "limitations": [
+  "Pokrytí kulturních programů není úplné. InBudějovice nezobrazily konkrétní datované akce; týdenní přehled ICM nebyl mimo Facebook dostupný. Facebook se dle zadání nekontroloval.",
+  "Divadlo u Kapličky zobrazuje starý program z ledna 2023 a Budějcké akce poskytly neaktuální výpis; z těchto zdrojů nebyla převzata žádná akce.",
+  "Jihočeské muzeum má v pondělí zavřeno; jeho výstavy nebyly zařazeny. Dopolední představení Zavolejte Jeevese v 10:00 je podle divadla zrušené a není zařazeno.",
+  "Prachatice: chybí měsíční podklad nebo je neplatný (prachatice-2026-12.json: FileNotFoundError)."
+ ],
+ "news": [],
+ "ai_news": [],
+ "money": {
+  "cnb_date": "04.12.2026",
+  "eur": "24,400",
+  "ono_valid": "25.11.2026",
+  "ono": [
+   {
+    "name": "Dolní Dvořiště - ONO I",
+    "n95": "35,90",
+    "diesel": "40,50"
+   },
+   {
+    "name": "Jindřichův Hradec",
+    "n95": "35,90",
+    "diesel": "40,50"
+   },
+   {
+    "name": "Planá nad Lužnicí",
+    "n95": "35,90",
+    "diesel": "40,50"
+   },
+   {
+    "name": "Podolí u Písku",
+    "n95": "35,90",
+    "diesel": "40,50"
+   }
+  ]
+ }
+}
