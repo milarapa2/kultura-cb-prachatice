@@ -1,0 +1,260 @@
+{
+ "date": "2026-12-08",
+ "checked_at": "2026-12-08T07:32:41+01:00",
+ "sources": [
+  {
+   "name": "Jihočeské divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/program",
+   "status": "ok"
+  },
+  {
+   "name": "DK Metropol",
+   "url": "https://www.metropolcb.cz/program/veskere-akce/galerie-nahore-jan-kopecky-frantisek-weyda-ceska-priroda-trikrat-jinak-vernisaz/2512/",
+   "status": "ok"
+  },
+  {
+   "name": "Kino Kafé 7 – detailní seznam",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?dni=vse",
+   "status": "ok"
+  },
+  {
+   "name": "Horká vana – veřejné iCalendar kalendáře",
+   "url": "https://horkavanacb.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "Českobudějovický advent",
+   "url": "https://ceskobudejovickyadvent.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeská univerzita",
+   "url": "https://www.jcu.cz/cz/univerzita/kalendar-akci/569-adventni-koncert-jihoceske-univerzity-4/2026-12-08-19-00",
+   "status": "ok"
+  },
+  {
+   "name": "Turistický kalendář České Budějovice",
+   "url": "https://www.budejce.cz/kalendar",
+   "status": "ok"
+  },
+  {
+   "name": "Divadlo u Kapličky",
+   "url": "https://divadloukaplicky.cz/program/",
+   "status": "stale"
+  },
+  {
+   "name": "InBudějovice",
+   "url": "https://www.inbudejovice.cz/kalendar-akci",
+   "status": "unavailable"
+  },
+  {
+   "name": "Budějcké akce",
+   "url": "https://www.budejckeakce.cz/",
+   "status": "stale"
+  },
+  {
+   "name": "ICM České Budějovice – týdenní přehled",
+   "url": "https://www.icmcb.cz/",
+   "status": "unavailable"
+  },
+  {
+   "name": "GoOut České Budějovice",
+   "url": "https://goout.net/cs/ceske-budejovice/akce/lezdyvlkk/",
+   "status": "ok"
+  },
+  {
+   "name": "Městský kalendář Prachatice API",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-12-08&end_date=2026-12-08%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatický zpravodaj",
+   "url": "https://visit.prachatice.eu/",
+   "status": "unavailable"
+  }
+ ],
+ "events": [
+  {
+   "kind": "Divadlo",
+   "time": "10:00",
+   "title": "Ježíšek Superstar",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2702-jezisek-superstar"
+  },
+  {
+   "kind": "Akce",
+   "time": "15:00",
+   "title": "Vánoční hvězda – přehlídka mladých talentů",
+   "venue": "Adventní pódium, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/vanocni-hvezda-3/"
+  },
+  {
+   "kind": "Film",
+   "time": "16:05",
+   "title": "Villeneuve: Zrození šampióna",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "17:00",
+   "title": "Ježíšek Superstar",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2702-jezisek-superstar"
+  },
+  {
+   "kind": "Akce",
+   "time": "17:00",
+   "title": "Česká příroda třikrát jinak – vernisáž Jana Kopeckého a Františka Weydy",
+   "venue": "Galerie Nahoře, DK Metropol",
+   "url": "https://www.metropolcb.cz/program/veskere-akce/galerie-nahore-jan-kopecky-frantisek-weyda-ceska-priroda-trikrat-jinak-vernisaz/2512/"
+  },
+  {
+   "kind": "Akce",
+   "time": "17:00",
+   "title": "Trio Traktůrek",
+   "venue": "Adventní pódium, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/trio-trakturek/"
+  },
+  {
+   "kind": "Akce",
+   "time": "17:00",
+   "title": "Martin Loew: Japonsko – cestovatelská přednáška",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?dni=vse"
+  },
+  {
+   "kind": "Akce",
+   "time": "17:30",
+   "title": "Autorské čtení Simone Scharbert",
+   "venue": "Horká vana, Česká 222/7, České Budějovice",
+   "url": "https://horkavanacb.cz/program/"
+  },
+  {
+   "kind": "Film",
+   "time": "18:05",
+   "title": "Bára Basiková",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "18:30",
+   "title": "Jak vytáhnout kořeny",
+   "venue": "Malé divadlo – zkušebna",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2783-jak-vytahnout-koreny"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "Čardášová princezna",
+   "venue": "Jihočeské divadlo – Budova JD",
+   "url": "https://www.jihoceskedivadlo.cz/porad/3106-cardasova-princezna"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:00",
+   "title": "Adventní koncert Jihočeské univerzity",
+   "venue": "Katedrála sv. Mikuláše, České Budějovice",
+   "url": "https://www.jcu.cz/cz/univerzita/kalendar-akci/569-adventni-koncert-jihoceske-univerzity-4/2026-12-08-19-00"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:30",
+   "title": "Líný kvartet – Vánoční blues",
+   "venue": "Adventní pódium, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/liny-kvartet/"
+  },
+  {
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Behemot!",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Jakub",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?dni=vse"
+  }
+ ],
+ "prachatice_events": [
+  {
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "Malý jarmark vánočních radostí",
+   "venue": "Rodinné centrum Sluníčko",
+   "url": "https://visit.prachatice.eu/udalost/maly-jarmark-vanocnich-radosti/"
+  },
+  {
+   "kind": "Akce",
+   "time": "17:00",
+   "title": "Adventní podvečery 2026",
+   "venue": "Velké náměstí",
+   "url": "https://visit.prachatice.eu/udalost/adventni-podvecery-2026-2/"
+  },
+  {
+   "kind": "Film",
+   "time": "17:00",
+   "title": "Asterix a Obelix: Království Núbie",
+   "venue": "Kino Národka",
+   "url": "https://visit.prachatice.eu/udalost/asterix-a-obelix-kralovstvi-nubie/"
+  },
+  {
+   "kind": "Akce",
+   "time": "17:00",
+   "title": "Prosincové saunové ceremoniály a peelingy",
+   "venue": "Saunový svět",
+   "url": "https://visit.prachatice.eu/udalost/prosincove-saunove-ceremonialy-a-peelingy-2/"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:00",
+   "title": "Vojta Nedvěd",
+   "venue": "Městské divadlo",
+   "url": "https://visit.prachatice.eu/udalost/vojta-nedved/"
+  }
+ ],
+ "weekend_events": [],
+ "limitations": [
+  "Pokrytí kulturních programů není úplné; InBudějovice neukázaly konkrétní datované akce a aktuální týdenní přehled ICM nebyl dostupný. Facebook se dle zadání nepoužil.",
+  "Divadlo u Kapličky a Budějcké akce neposkytly spolehlivý aktuální soupis pro dnešek; z těchto zdrojů nebyly převzaty nepotvrzené akce.",
+  "Prachatice: chybí měsíční podklad nebo je neplatný (prachatice-2026-12.json: FileNotFoundError)."
+ ],
+ "news": [],
+ "ai_news": [],
+ "money": {
+  "cnb_date": "07.12.2026",
+  "eur": "24,390",
+  "ono_valid": "07.12.2026",
+  "ono": [
+   {
+    "name": "Dolní Dvořiště - ONO I",
+    "n95": "36,50",
+    "diesel": "39,90"
+   },
+   {
+    "name": "Jindřichův Hradec",
+    "n95": "36,50",
+    "diesel": "39,90"
+   },
+   {
+    "name": "Planá nad Lužnicí",
+    "n95": "36,50",
+    "diesel": "39,90"
+   },
+   {
+    "name": "Podolí u Písku",
+    "n95": "36,50",
+    "diesel": "39,90"
+   }
+  ]
+ }
+}
