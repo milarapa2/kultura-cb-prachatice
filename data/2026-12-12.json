@@ -1,0 +1,267 @@
+{
+ "date": "2026-12-12",
+ "checked_at": "2026-12-12T07:44:24+01:00",
+ "sources": [
+  {
+   "name": "Městský kalendář Prachatice API",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-12-12&end_date=2026-12-12%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatický zpravodaj",
+   "url": "https://visit.prachatice.eu/",
+   "status": "unavailable"
+  },
+  {
+   "name": "InBudějovice",
+   "url": "https://www.inbudejovice.cz/kalendar-akci",
+   "status": "unavailable"
+  },
+  {
+   "name": "Budějce.cz",
+   "url": "https://www.budejce.cz/kalendar",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/program",
+   "status": "ok"
+  },
+  {
+   "name": "DK Metropol",
+   "url": "https://www.metropolcb.cz/program-colosseum.html",
+   "status": "ok"
+  },
+  {
+   "name": "Divadlo u Kapličky",
+   "url": "https://divadloukaplicky.cz/program/",
+   "status": "stale"
+  },
+  {
+   "name": "DS J. K. Tyl",
+   "url": "https://dsjktylcb.cz/2026/12/12/",
+   "status": "ok"
+  },
+  {
+   "name": "Horká vana",
+   "url": "https://horkavanacb.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0",
+   "status": "unavailable"
+  },
+  {
+   "name": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/",
+   "status": "unavailable"
+  },
+  {
+   "name": "Jihočeské muzeum",
+   "url": "https://www.muzeumcb.cz/navstivte-nas/oteviraci-doba/",
+   "status": "ok"
+  },
+  {
+   "name": "Českobudějovický advent",
+   "url": "https://ceskobudejovickyadvent.cz/",
+   "status": "ok"
+  },
+  {
+   "name": "Krampuslauf České Budějovice",
+   "url": "https://www.krampuslaufcb.cz/akce/nejvetsi-krampuslauf-v-ceske-republice-je-zpet",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeská filharmonie",
+   "url": "https://jfcb.cz/koncerty/ceska-mse-vanocni-22",
+   "status": "ok"
+  },
+  {
+   "name": "GoOut České Budějovice",
+   "url": "https://goout.net/cs/ceske-budejovice/akce/lezdyvlkk/",
+   "status": "ok"
+  }
+ ],
+ "events": [
+  {
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "Pohádka Jak čertík psal Ježíškovi",
+   "venue": "Adventní náměstí, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/pohadka-jak-certik-psal-jeziskovi/"
+  },
+  {
+   "kind": "Akce",
+   "time": "13:00",
+   "title": "Bárováček",
+   "venue": "Adventní náměstí, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/barovacek/"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "15:00",
+   "title": "Babi Bejvávalo",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/program"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "15:00",
+   "title": "Malý princ – PREMIÉRA I",
+   "venue": "Divadlo u Kapličky",
+   "url": "https://dsjktylcb.cz/aktualni-program/maly-princ-premiera-i/"
+  },
+  {
+   "kind": "Akce",
+   "time": "15:00",
+   "title": "Křížalobraní",
+   "venue": "Adventní náměstí, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/krizalobrani/"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "16:00",
+   "title": "Sněhová královna",
+   "venue": "Jihočeské divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/program"
+  },
+  {
+   "kind": "Akce",
+   "time": "16:00",
+   "title": "Česká mše vánoční",
+   "venue": "Kostel sv. Anny",
+   "url": "https://jfcb.cz/koncerty/ceska-mse-vanocni-22"
+  },
+  {
+   "kind": "Akce",
+   "time": "16:00",
+   "title": "Sbor ČAG",
+   "venue": "Adventní náměstí, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/sbor-cag/"
+  },
+  {
+   "kind": "Akce",
+   "time": "18:00",
+   "title": "Třetí míza",
+   "venue": "Adventní náměstí, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/treti-miza/"
+  },
+  {
+   "kind": "Akce",
+   "time": "18:00",
+   "title": "Krampuslauf České Budějovice vol. 8",
+   "venue": "Výstaviště České Budějovice",
+   "url": "https://www.krampuslaufcb.cz/akce/nejvetsi-krampuslauf-v-ceske-republice-je-zpet"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "Cimrman/Smoljak/Svěrák – Hospoda Na mýtince",
+   "venue": "DK Metropol, divadelní sál",
+   "url": "https://www.metropolcb.cz/program/divadelni-predstaveni/cimrmansmoljaksverak-hospoda-na-mytince/2485/"
+  },
+  {
+   "kind": "Akce",
+   "time": "20:00",
+   "title": "MP3",
+   "venue": "Adventní náměstí, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/mp3/"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:30",
+   "title": "Beseda – Novinky letošní botanické sezóny",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/spolky-a-kluby/jihoceska-pobocka-ceske-botanicke-spolecnosti/exkurze-a-prednasky/beseda-novinky-letosni-botanicke-sezony-7.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "",
+   "title": "RETROGAMING – Počátky osobních počítačů u nás",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/retrogaming-pocatky-osobnich-pocitacu-u-nas.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "",
+   "title": "Doplňky krásy a elegance",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/doplnky-krasy-a-elegance.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "",
+   "title": "Hřibovité houby v jižních Čechách",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/hribovite-houby-v-jiznich-cechach.html"
+  }
+ ],
+ "prachatice_events": [
+  {
+   "kind": "Akce",
+   "time": "13:00",
+   "title": "Aprés – ski: Bar na Knížecí",
+   "venue": "Knížecí pivovar Prachatice",
+   "url": "https://visit.prachatice.eu/udalost/apres-ski-bar-na-knizeci/"
+  },
+  {
+   "kind": "Akce",
+   "time": "17:00",
+   "title": "Adventní podvečery 2026",
+   "venue": "Velké náměstí",
+   "url": "https://visit.prachatice.eu/udalost/adventni-podvecery-2026-6/"
+  },
+  {
+   "kind": "Akce",
+   "time": "17:00",
+   "title": "Prosincové saunové ceremoniály a peelingy",
+   "venue": "Saunový svět",
+   "url": "https://visit.prachatice.eu/udalost/prosincove-saunove-ceremonialy-a-peelingy-4/"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:00",
+   "title": "Italské Abruzzo s Tomášem z Line of Wine",
+   "venue": "Cafe Madona",
+   "url": "https://visit.prachatice.eu/udalost/italske-abruzzo-s-tomasem-z-line-of-wine/"
+  }
+ ],
+ "weekend_events": [],
+ "limitations": [
+  "Prachatice: chybí měsíční podklad nebo je neplatný (prachatice-2026-12.json: FileNotFoundError).",
+  "Biograf Kotva: oficiální program se v prohlížeči nepodařilo načíst; žádné projekce nepřebírány z agregátorů.",
+  "InBudějovice: přesměrování na úvod a vložený Guidle bez ověřitelného dnešního programu.",
+  "Divadlo u Kapličky: vlastní tabulka programu zastaralá (2023); Malý princ ověřen v programu souboru J. K. Tyl.",
+  "Krampuslauf: v detailu rozporný údaj otevření areálu 10:00 proti 16:00 v textu; uveden jen začátek hlavního programu 18:00.",
+  "Pokrytí dnešních akcí není úplné; Horká vana a další jednotlivé programy bez jednoznačně ověřeného dnešního výskytu nejsou zahrnuty.",
+  "Kino Kafé 7: po načtení v prohlížeči s Europe/Prague (UTC offset -60) se nevykreslily detailní řádky projekcí; filmy bez potvrzení názvu, data a času vynechány."
+ ],
+ "news": [],
+ "ai_news": [],
+ "money": {
+  "ono_valid": "10.12.2026",
+  "ono": [
+   {
+    "name": "Dolní Dvořiště - ONO I",
+    "n95": "36,50",
+    "diesel": "38,90"
+   },
+   {
+    "name": "Jindřichův Hradec",
+    "n95": "36,50",
+    "diesel": "38,90"
+   },
+   {
+    "name": "Planá nad Lužnicí",
+    "n95": "36,50",
+    "diesel": "38,90"
+   },
+   {
+    "name": "Podolí u Písku",
+    "n95": "36,50",
+    "diesel": "38,90"
+   }
+  ]
+ }
+}
