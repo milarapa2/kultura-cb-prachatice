@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "checked_at": "2026-12-12T07:44:24+01:00",
+ "checked_at": "2026-12-12T07:54:43+01:00",
  "sources": [
   {
    "name": "Městský kalendář Prachatice API",
@@ -103,7 +103,7 @@
    "time": "15:00",
    "title": "Babi Bejvávalo",
    "venue": "Malé divadlo",
-   "url": "https://www.jihoceskedivadlo.cz/program"
+   "url": "https://www.jihoceskedivadlo.cz/porad/3102-babi-bejvavalo"
   },
   {
    "kind": "Divadlo",
@@ -124,7 +124,7 @@
    "time": "16:00",
    "title": "Sněhová královna",
    "venue": "Jihočeské divadlo",
-   "url": "https://www.jihoceskedivadlo.cz/program"
+   "url": "https://www.jihoceskedivadlo.cz/porad/2919-snehova-kralovna"
   },
   {
    "kind": "Akce",
@@ -167,13 +167,6 @@
    "title": "MP3",
    "venue": "Adventní náměstí, náměstí Přemysla Otakara II.",
    "url": "https://ceskobudejovickyadvent.cz/event/mp3/"
-  },
-  {
-   "kind": "Akce",
-   "time": "09:30",
-   "title": "Beseda – Novinky letošní botanické sezóny",
-   "venue": "Jihočeské muzeum, Dukelská 1",
-   "url": "https://www.muzeumcb.cz/spolky-a-kluby/jihoceska-pobocka-ceske-botanicke-spolecnosti/exkurze-a-prednasky/beseda-novinky-letosni-botanicke-sezony-7.html"
   },
   {
    "kind": "Akce",
@@ -235,7 +228,8 @@
   "Divadlo u Kapličky: vlastní tabulka programu zastaralá (2023); Malý princ ověřen v programu souboru J. K. Tyl.",
   "Krampuslauf: v detailu rozporný údaj otevření areálu 10:00 proti 16:00 v textu; uveden jen začátek hlavního programu 18:00.",
   "Pokrytí dnešních akcí není úplné; Horká vana a další jednotlivé programy bez jednoznačně ověřeného dnešního výskytu nejsou zahrnuty.",
-  "Kino Kafé 7: po načtení v prohlížeči s Europe/Prague (UTC offset -60) se nevykreslily detailní řádky projekcí; filmy bez potvrzení názvu, data a času vynechány."
+  "Kino Kafé 7: po načtení v prohlížeči s Europe/Prague (UTC offset -60) se nevykreslily detailní řádky projekcí; filmy bez potvrzení názvu, data a času vynechány.",
+  "Botanická beseda 09:30: detail potvrdil datum a čas, nikoli konkrétní místo; vynechána."
  ],
  "news": [],
  "ai_news": [],
