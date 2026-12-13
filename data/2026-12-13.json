@@ -1,0 +1,913 @@
+{
+ "date": "2026-12-13",
+ "checked_at": "2026-12-13T07:35:00+01:00",
+ "sources": [
+  {
+   "name": "Městský kalendář Prachatice API",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-12-13&end_date=2026-12-13%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatický zpravodaj",
+   "url": "https://visit.prachatice.eu/",
+   "status": "unavailable"
+  },
+  {
+   "name": "InBudějovice",
+   "url": "https://www.inbudejovice.cz/kalendar-akci",
+   "status": "unavailable"
+  },
+  {
+   "name": "Budějce.cz",
+   "url": "https://www.budejce.cz/kalendar",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/program",
+   "status": "ok"
+  },
+  {
+   "name": "DK Metropol",
+   "url": "https://www.metropolcb.cz/program-colosseum.html",
+   "status": "ok"
+  },
+  {
+   "name": "Divadlo u Kapličky",
+   "url": "https://divadloukaplicky.cz/program/",
+   "status": "stale"
+  },
+  {
+   "name": "Horká vana",
+   "url": "https://horkavanacb.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské muzeum",
+   "url": "https://www.muzeumcb.cz/navstivte-nas/oteviraci-doba/",
+   "status": "ok"
+  },
+  {
+   "name": "Českobudějovický advent",
+   "url": "https://ceskobudejovickyadvent.cz/program/",
+   "status": "unavailable"
+  },
+  {
+   "name": "GoOut České Budějovice",
+   "url": "https://goout.net/cs/ceske-budejovice/akce/lezdyvlkk/",
+   "status": "ok"
+  },
+  {
+   "name": "GoOut Prachatice",
+   "url": "https://goout.net/cs/prachatice/akce/lezwmynkk/",
+   "status": "ok"
+  }
+ ],
+ "events": [
+  {
+   "kind": "Akce",
+   "time": "16:15",
+   "title": "Adventní Černá věž",
+   "venue": "Černá věž, sraz u sochy J. V. Jirsíka",
+   "url": "https://www.budejce.cz/kalendar/1342554878-adventni-cerna-vez"
+  },
+  {
+   "kind": "Akce",
+   "time": "17:15",
+   "title": "Adventní Černá věž",
+   "venue": "Černá věž, sraz u sochy J. V. Jirsíka",
+   "url": "https://www.budejce.cz/kalendar/1342554878-adventni-cerna-vez"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "16:00",
+   "title": "Sněhová královna",
+   "venue": "Budova Jihočeského divadla",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2919-snehova-kralovna"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:30",
+   "title": "Triple Crown of Hiking – cestovatelská přednáška",
+   "venue": "Biograf Kotva, kavárna",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "kind": "Film",
+   "time": "14:30",
+   "title": "Santova kouzelná dílna",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "16:05",
+   "title": "Vivaldi a já",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "18:15",
+   "title": "Dobré vibrace",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Já, Rocky",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "15:45",
+   "title": "Hexe: Magický svět",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "kind": "Film",
+   "time": "18:00",
+   "title": "Duchové džungle",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "kind": "Film",
+   "time": "19:30",
+   "title": "Kdyby se holubi proměnili ve zlato",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "kind": "Akce",
+   "time": "",
+   "title": "RETROGAMING – Počátky osobních počítačů u nás",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/retrogaming-pocatky-osobnich-pocitacu-u-nas.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "",
+   "title": "Doplňky krásy a elegance",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/doplnky-krasy-a-elegance.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "",
+   "title": "Hřibovité houby v jižních Čechách",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/hribovite-houby-v-jiznich-cechach.html"
+  }
+ ],
+ "prachatice_events": [
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Advent v KreBulu",
+   "venue": "KreBul, Zlatá stezka 145",
+   "url": "https://visit.prachatice.eu/udalost/advent-v-krebulu-2/"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Bleší trh a KreBul obchůdek",
+   "venue": "KreBul, Zlatá stezka 145",
+   "url": "https://visit.prachatice.eu/udalost/blesi-trh-a-krebul-obchudek-7/"
+  },
+  {
+   "kind": "Akce",
+   "time": "15:00",
+   "title": "Adventní korzo",
+   "venue": "Velké náměstí",
+   "url": "https://visit.prachatice.eu/udalost/adventni-korzo-2/"
+  },
+  {
+   "kind": "Akce",
+   "time": "18:00",
+   "title": "Prachatický advent – 3. adventní neděle",
+   "venue": "Velké náměstí",
+   "url": "https://visit.prachatice.eu/udalost/prachaticky-advent-3-adventni-nedele/"
+  }
+ ],
+ "weekend_events": [],
+ "week_events": [
+  {
+   "day": "2026-12-14",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "15:20",
+   "title": "Na nové začátky!",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-14",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "17:10",
+   "title": "Behemot!",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-14",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "19:30",
+   "title": "Arménie – cestovatelská přednáška Dalibora Kalčíka",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-14",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "09:00",
+   "title": "Kdyby se holubi proměnili ve zlato | PRO ŠKOLY",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-14",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "14:30",
+   "title": "Dřevorubec",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-14",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "17:00",
+   "title": "Divoký kůň Devítka",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-14",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "19:30",
+   "title": "Věčný svit neposkvrněné mysli",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-14",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "19:30",
+   "title": "Vyšší moc",
+   "venue": "Jihočeské divadlo, Na Půdě",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2931-vyssi-moc"
+  },
+  {
+   "day": "2026-12-14",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "19:00",
+   "title": "Hospodský kvíz – Horká vana",
+   "venue": "Horká vana, Česká 222/7",
+   "url": "https://horkavanacb.cz/program/"
+  },
+  {
+   "day": "2026-12-15",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "15:50",
+   "title": "Dobré vibrace",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-15",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "17:35",
+   "title": "Milovaný",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-15",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "20:10",
+   "title": "Divoký kůň Devítka",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-15",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "17:30",
+   "title": "Vyvolený",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-15",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "19:30",
+   "title": "Bezúčelné procházky mezi žánry: Česká avantgardní fotografie a film",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-15",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "10:00",
+   "title": "Hej Mistře",
+   "venue": "Budova Jihočeského divadla",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2612-hej-mistre"
+  },
+  {
+   "day": "2026-12-15",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "17:00",
+   "title": "Mikulášská",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2925-mikulasska"
+  },
+  {
+   "day": "2026-12-15",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "Hej Mistře",
+   "venue": "Budova Jihočeského divadla",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2612-hej-mistre"
+  },
+  {
+   "day": "2026-12-15",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "19:30",
+   "title": "Vyšší moc",
+   "venue": "Jihočeské divadlo, Na Půdě",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2931-vyssi-moc"
+  },
+  {
+   "day": "2026-12-15",
+   "city": "Prachatice",
+   "kind": "Akce",
+   "time": "19:00",
+   "title": "Martina Merisi – Španělsko 3× jinak: Camino, Pyreneje a divoký sever",
+   "venue": "Městské divadlo",
+   "url": "https://visit.prachatice.eu/udalost/martina-merisi-spanelsko-3x-jinak-camino-pyreneje-a-divoky-sever/"
+  },
+  {
+   "day": "2026-12-16",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "15:40",
+   "title": "Ebenezer: Vánoční koleda",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-16",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "17:55",
+   "title": "Pozvání",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-16",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "20:00",
+   "title": "De Gaulle 2: Svoboda",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-16",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "00:01",
+   "title": "Duna: Část třetí",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-16",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "09:30",
+   "title": "Všichni fotři jsou lotři",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-16",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "17:00",
+   "title": "Mikulášská",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2925-mikulasska"
+  },
+  {
+   "day": "2026-12-16",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "Hej Mistře",
+   "venue": "Budova Jihočeského divadla",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2612-hej-mistre"
+  },
+  {
+   "day": "2026-12-16",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "19:30",
+   "title": "Cyrano z Bergeracu",
+   "venue": "Jihočeské divadlo, Na Půdě",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2700-cyrano-z-bergeracu"
+  },
+  {
+   "day": "2026-12-16",
+   "city": "Prachatice",
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "Vánoční jarmark",
+   "venue": "Hospicový park",
+   "url": "https://visit.prachatice.eu/udalost/vanocni-jarmark-2/"
+  },
+  {
+   "day": "2026-12-17",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "15:10",
+   "title": "Dalajláma - Oceán moudrosti",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-17",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "16:50",
+   "title": "Avengers: Doomsday",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-17",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Duna: Část třetí",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-17",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "17:00",
+   "title": "Duna: Část třetí",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-17",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Avengers: Doomsday",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-17",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "10:00",
+   "title": "Hej Mistře",
+   "venue": "Budova Jihočeského divadla",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2612-hej-mistre"
+  },
+  {
+   "day": "2026-12-17",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "17:00",
+   "title": "Mikulášská",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2925-mikulasska"
+  },
+  {
+   "day": "2026-12-17",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "Hej Mistře",
+   "venue": "Budova Jihočeského divadla",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2612-hej-mistre"
+  },
+  {
+   "day": "2026-12-17",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "1968",
+   "venue": "Český rozhlas České Budějovice",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2812-1968"
+  },
+  {
+   "day": "2026-12-17",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "19:00",
+   "title": "Hospodský kvíz – Horká vana",
+   "venue": "Horká vana, Česká 222/7",
+   "url": "https://horkavanacb.cz/program/"
+  },
+  {
+   "day": "2026-12-18",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "15:50",
+   "title": "Behemot!",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-18",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "18:10",
+   "title": "Dobré vibrace",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-18",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Duna: Část třetí",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-18",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "09:00",
+   "title": "Ta druhá | PRO ŠKOLY",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-18",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "17:30",
+   "title": "Wildwood: Tajemství zakázaného lesa",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-18",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Milovaný",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-18",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "17:00",
+   "title": "Mikulášská",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2925-mikulasska"
+  },
+  {
+   "day": "2026-12-18",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "Smolný pich aneb Pitomý porno",
+   "venue": "Budova Jihočeského divadla",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2808-smolny-pich-aneb-pitomy-porno"
+  },
+  {
+   "day": "2026-12-18",
+   "city": "Prachatice",
+   "kind": "Akce",
+   "time": "15:00",
+   "title": "12. ročník soutěže Nej cukroví roku 2026",
+   "venue": "KreBul, Zlatá stezka 145",
+   "url": "https://visit.prachatice.eu/udalost/12-rocnik-souteze-nej-cukrovi-roku-2026/"
+  },
+  {
+   "day": "2026-12-18",
+   "city": "Prachatice",
+   "kind": "Akce",
+   "time": "18:00",
+   "title": "Svíčka pro Václava Havla",
+   "venue": "Velké náměstí",
+   "url": "https://visit.prachatice.eu/udalost/svicka-pro-vaclava-havla/"
+  },
+  {
+   "day": "2026-12-18",
+   "city": "Prachatice",
+   "kind": "Akce",
+   "time": "19:00",
+   "title": "JOSEF VOJTEK: SHOW POKRAČUJE",
+   "venue": "Kongresové centrum Prachatice",
+   "url": "https://visit.prachatice.eu/udalost/josef-vojtek-show-pokracuje-2/"
+  },
+  {
+   "day": "2026-12-19",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "13:15",
+   "title": "Santova kouzelná dílna",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-19",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "14:40",
+   "title": "Láska nebeská",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-19",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "17:10",
+   "title": "Duna: Část třetí",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-19",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Duna: Část třetí",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-19",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "10:00",
+   "title": "Vánoční sen",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-19",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "14:15",
+   "title": "Zvířátka a Vánoce",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-19",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "15:45",
+   "title": "Santova kouzelná dílna",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-19",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "17:15",
+   "title": "Duna: Část třetí",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-19",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "17:00",
+   "title": "Ježíšek Superstar",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2702-jezisek-superstar"
+  },
+  {
+   "day": "2026-12-19",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "18:00",
+   "title": "Lazebník sevillský",
+   "venue": "Budova Jihočeského divadla",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2708-lazebnik-sevillsky"
+  },
+  {
+   "day": "2026-12-19",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "10:00",
+   "title": "Pohádkovaná aneb pohádky pro děti v Horké vaně",
+   "venue": "Horká vana, Česká 222/7",
+   "url": "https://horkavanacb.cz/program/"
+  },
+  {
+   "day": "2026-12-20",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "12:55",
+   "title": "Hexe: Magický svět",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-20",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "15:00",
+   "title": "Ebenezer: Vánoční koleda",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-20",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "17:10",
+   "title": "Duna: Část třetí",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-20",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Avengers: Doomsday",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "day": "2026-12-20",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "15:00",
+   "title": "Angry Birds ve filmu 3",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-20",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "17:00",
+   "title": "De Gaulle 1: Odboj",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-20",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "20:00",
+   "title": "De Gaulle 2: Svoboda",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-20",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "DFS Úsvitáček: Od adventu po Tři krále",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "day": "2026-12-20",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "10:00",
+   "title": "Ježíšek Superstar",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2702-jezisek-superstar"
+  },
+  {
+   "day": "2026-12-20",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "16:00",
+   "title": "Hej Mistře",
+   "venue": "Budova Jihočeského divadla",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2612-hej-mistre"
+  },
+  {
+   "day": "2026-12-20",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "17:00",
+   "title": "Ježíšek Superstar",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2702-jezisek-superstar"
+  },
+  {
+   "day": "2026-12-20",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "16:15",
+   "title": "Adventní Černá věž",
+   "venue": "Černá věž, sraz u sochy J. V. Jirsíka",
+   "url": "https://www.budejce.cz/kalendar/1342554878-adventni-cerna-vez"
+  },
+  {
+   "day": "2026-12-20",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "17:15",
+   "title": "Adventní Černá věž",
+   "venue": "Černá věž, sraz u sochy J. V. Jirsíka",
+   "url": "https://www.budejce.cz/kalendar/1342554878-adventni-cerna-vez"
+  },
+  {
+   "day": "2026-12-20",
+   "city": "Prachatice",
+   "kind": "Akce",
+   "time": "18:00",
+   "title": "Prachatický advent – 4. adventní neděle",
+   "venue": "Velké náměstí",
+   "url": "https://visit.prachatice.eu/udalost/prachaticky-advent-4-adventni-nedele/"
+  }
+ ],
+ "limitations": [
+  "Prachatice: chybí měsíční podklad nebo je neplatný (prachatice-2026-12.json: FileNotFoundError).",
+  "InBudějovice: přístup k přehledu vrací 401; vložený Guidle bez ověřitelného konkrétního programu nepoužit.",
+  "Divadlo u Kapličky: vlastní tabulka programu nemá aktuální ověřitelný rozpis.",
+  "Českobudějovický advent: program pořadatele vrací 401; neověřené jednotlivé položky pódia vynechány.",
+  "Pokrytí dnešních akcí není úplné; jednotlivé programy pořadatelů a galerií nemusí být zachyceny.",
+  "Adventní Černá věž: pořadatel žádá ověření konání v den akce kvůli možné změně počasí.",
+  "Týden: přehled 14.–20. 12. je výběr ověřených položek z dostupných programů; další pořadatelé, adventní pódium a výstavy mimo potvrzenou jednotlivou otevírací dobu nemusí být pokryty. Budoucí program se může změnit.",
+  "Týden: městský InBudějovice/Guidle nepřístupný; prosincový prachatický zpravodaj chybí, Prachatice pokryty městským API po jednotlivých dnech.",
+  "Týden: sobotní představení Ježíšek Superstar v 10:00 je výslovně zrušené a není zařazeno; prohlídky Černé věže může ovlivnit počasí."
+ ],
+ "news": [],
+ "ai_news": [],
+ "money": {
+  "ono_valid": "10.12.2026",
+  "ono": [
+   {
+    "name": "Dolní Dvořiště - ONO I",
+    "n95": "36,50",
+    "diesel": "38,90"
+   },
+   {
+    "name": "Jindřichův Hradec",
+    "n95": "36,50",
+    "diesel": "38,90"
+   },
+   {
+    "name": "Planá nad Lužnicí",
+    "n95": "36,50",
+    "diesel": "38,90"
+   },
+   {
+    "name": "Podolí u Písku",
+    "n95": "36,50",
+    "diesel": "38,90"
+   }
+  ]
+ }
+}
