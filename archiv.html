@@ -8,16 +8,16 @@
 <style>
 :root{--bg:#edf1f0;--card:#fff;--fg:#13201f;--mut:#56645f;--line:#d6dfdc;--soft:#e4ebe9;--acc:#0d6a6e;--acc-ink:#fff;
 --c1:#0d6a6e;--c2:#b26a10;--film:#7d4fa3;--div:#bf4329;--akce:#0d6a6e;--up:#bf4329;--down:#2c7a3f;--warn:#8a5a00;--kid:#fff0d1;--kid-b:#f0b54a;--kid-ink:#8a4b00}
-@media (prefers-color-scheme:dark){:root{--bg:#0c1415;--card:#132022;--fg:#e3ebe9;--mut:#93a39f;--line:#243638;--soft:#1a2b2d;--acc:#4cb8b3;--acc-ink:#062022;
+@media (prefers-color-scheme:dark){:root{--bg:#0a1213;--card:#15252a;--fg:#e6eeec;--mut:#a9b8b4;--line:#2d4447;--soft:#1a2b2d;--acc:#4cb8b3;--acc-ink:#062022;
 --c1:#4cb8b3;--c2:#e8a64a;--film:#c49ee3;--div:#f0896f;--akce:#4cb8b3;--up:#f0896f;--down:#7fd08f;--warn:#e8b04f;--kid:#33260f;--kid-b:#a8761f;--kid-ink:#f3c56b;color-scheme:dark}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 "Source Sans 3",system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 "Source Sans 3",system-ui,sans-serif}
 main{max-width:1120px;margin:0 auto;padding:18px 16px 48px}
 header{display:flex;flex-wrap:wrap;align-items:flex-end;gap:4px 16px;padding:6px 0 4px}
 .kicker{margin:0;font:600 .78rem/1 "Source Sans 3",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
 header h1{font:700 clamp(1.6rem,4vw,2.3rem)/1.1 "Bricolage Grotesque",system-ui,sans-serif;margin:4px 0 0;text-wrap:balance;letter-spacing:-.01em}
 header .v{margin:2px 0 0}nav{display:flex;gap:6px;margin-left:auto}nav a{color:var(--acc);text-decoration:none;font-weight:600;padding:6px 10px;border-radius:8px}nav a:hover{background:var(--soft)}
-h2{font:700 1.12rem/1.25 "Bricolage Grotesque",system-ui,sans-serif;margin:0 0 4px;text-wrap:balance}
-h3{font:600 .98rem/1.3 "Bricolage Grotesque",system-ui,sans-serif;margin:14px 0 4px}
+h2{font:700 1.32rem/1.25 "Bricolage Grotesque",system-ui,sans-serif;margin:0 0 6px;text-wrap:balance;letter-spacing:-.005em}
+h3{font:600 1.08rem/1.3 "Bricolage Grotesque",system-ui,sans-serif;margin:16px 0 4px}h4{font:600 1rem/1.3 "Bricolage Grotesque",system-ui,sans-serif;margin:12px 0 4px}
 a{color:inherit;text-decoration-color:var(--line);text-underline-offset:3px}a:hover{text-decoration-color:var(--acc)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px;margin-top:16px;align-items:start}
 .grid>section,.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-width:0}
@@ -27,7 +27,7 @@ a{color:inherit;text-decoration-color:var(--line);text-underline-offset:3px}a:ho
 .ev .t{font-variant-numeric:tabular-nums;font-weight:700;position:relative;padding-left:12px}
 .ev .t::before{content:"";position:absolute;left:0;top:.45em;width:7px;height:7px;border-radius:50%;background:var(--akce)}
 .ev.k-film .t::before{background:var(--film)}.ev.k-divadlo .t::before{background:var(--div)}.m{min-width:0}
-.v{color:var(--mut);font-size:.88rem}
+.v{color:var(--mut);font-size:.9rem}
 .legend{display:flex;flex-wrap:wrap;gap:14px;font-size:.8rem;color:var(--mut);margin:10px 0 0}
 .legend span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px;background:var(--c)}
 .plain li{padding:6px 0;border-top:1px solid var(--line)}.plain li:first-child{border-top:0}
@@ -49,8 +49,8 @@ footer{margin-top:28px;color:var(--mut);font-size:.8rem}
 .cal{font-size:.78rem;color:var(--mut);white-space:nowrap;text-decoration:none;border:1px solid var(--line);border-radius:6px;padding:0 5px}.cal:hover{color:var(--fg);border-color:var(--acc)}
 .up{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:5;width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;background:var(--acc);color:var(--acc-ink);text-decoration:none;font-size:1.3rem;box-shadow:0 2px 8px rgba(0,0,0,.25)}
 .week h3{margin:14px 0 4px}.links{margin:14px 0 0;font-size:.9rem}.links a{margin-right:14px}
-.tabs{position:sticky;top:0;z-index:3;display:flex;gap:4px;overflow-x:auto;margin:20px -16px 0;padding:10px 16px;background:var(--bg);border-bottom:1px solid var(--line);scrollbar-width:none}
-.tabs button{flex:none;font:600 .95rem/1 "Source Sans 3",system-ui,sans-serif;color:var(--mut);background:none;border:0;border-radius:10px;padding:9px 14px;cursor:pointer}
+.tabs{position:sticky;top:0;z-index:3;display:flex;gap:4px;overflow-x:auto;margin:12px -16px 0;padding:8px 16px;background:var(--bg);border-bottom:1px solid var(--line);scrollbar-width:none}
+.tabs button{flex:none;font:600 .95rem/1 "Source Sans 3",system-ui,sans-serif;color:var(--mut);background:none;border:0;border-radius:10px;padding:0 14px;min-height:44px;cursor:pointer}
 .tabs button:hover{color:var(--fg);background:var(--soft)}.tabs button[aria-selected="true"]{color:var(--acc-ink);background:var(--acc)}
 .arch{list-style:none;padding:0}.arch li{padding:6px 0;border-bottom:1px solid var(--line)}.arch a{color:var(--acc)}
 .domy{--dacc:#a4511c;border-top:5px solid var(--dacc)!important;background:linear-gradient(180deg,var(--dbg),var(--card) 140px)!important}
@@ -85,8 +85,8 @@ footer{margin-top:28px;color:var(--mut);font-size:.8rem}
 .tip{position:absolute;top:0;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:.82rem;white-space:nowrap;box-shadow:0 4px 14px rgb(0 0 0/.12);font-variant-numeric:tabular-nums}
 .tip i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
 .dt{margin-top:6px}
-.kids{margin-top:16px;background:var(--kid);border:2px solid var(--kid-b);border-radius:18px;padding:18px 20px}
-.kids>h2{font-size:1.5rem;color:var(--kid-ink);margin:0 0 10px}.kc.idea{border-top:3px solid var(--kid-b)}.kids .eyebrow{color:var(--kid-ink)}
+.kids{margin-top:16px;background:var(--kid);border:1px solid var(--kid-b);border-radius:16px;padding:16px 18px}
+.kids>h2{font-size:1.4rem;color:var(--kid-ink);margin:0 0 10px}.kc.idea{border-top:3px solid var(--kid-b)}.kids .eyebrow{color:var(--kid-ink)}
 .kgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
 .kc{background:var(--card);border-radius:14px;padding:14px 16px}.kc h3{font-size:1.2rem;margin:4px 0 6px}.kc p{margin:6px 0}
 .need{background:var(--kid);border-radius:10px;padding:8px 12px}
@@ -111,4 +111,10 @@ footer{margin-top:28px;color:var(--mut);font-size:.8rem}
 .cm-s{margin:0;flex:1;font:500 clamp(1.5rem,5vw,2.4rem)/1.35 "Source Sans 3",system-ui,sans-serif;overflow-y:auto}
 .cm-nav{display:grid;grid-template-columns:1fr 2fr;gap:12px}.cm-nav button{font:700 1.2rem/1 "Source Sans 3",system-ui,sans-serif;min-height:64px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
 .cm-nav .cm-n{background:var(--acc);color:var(--acc-ink);border:0}.cm-nav button:disabled{opacity:.35}
+.ideac{margin-top:12px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:14px;padding:14px 18px}.ideac h3{margin:4px 0 6px;font-size:1.15rem}.ideac p{margin:6px 0;max-width:72ch}
+.panel>:first-child{margin-top:16px}[id]{scroll-margin-top:72px}
+.stoik .sh{font-size:1.3rem;margin:4px 0 6px}.stoik p,.vize .vtx,.vize .vz p{font-size:1.05rem;line-height:1.65}.stoik .smy{font-size:1.18rem}
+.tile b{overflow-wrap:anywhere}div.tile{cursor:default}
+.rfd,.mtd{margin:10px 0 0;color:var(--fg);font-size:inherit}.rfd>summary,.mtd>summary{font-weight:600;color:var(--acc);padding:6px 0}.mtd .mtbox{margin-top:6px}
+@media (max-width:700px){.tabs{mask-image:linear-gradient(90deg,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent)}}
 </style></head><body><main id="top"><header><div><p class="kicker">Budějovice · Prachatice</p><h1>Archiv</h1><p class="v">starší denní přehledy</p></div><nav><a href="./">Dnes</a><a href="archiv.html">Archiv</a></nav></header><ul class="arch"><li><a href="den/2026-12-13.html">neděle 13. prosince 2026</a></li><li><a href="den/2026-12-12.html">sobota 12. prosince 2026</a></li><li><a href="den/2026-12-11.html">pátek 11. prosince 2026</a></li><li><a href="den/2026-12-10.html">čtvrtek 10. prosince 2026</a></li><li><a href="den/2026-12-09.html">středa 9. prosince 2026</a></li><li><a href="den/2026-12-08.html">úterý 8. prosince 2026</a></li><li><a href="den/2026-12-07.html">pondělí 7. prosince 2026</a></li><li><a href="den/2026-12-06.html">neděle 6. prosince 2026</a></li><li><a href="den/2026-12-05.html">sobota 5. prosince 2026</a></li><li><a href="den/2026-12-04.html">pátek 4. prosince 2026</a></li><li><a href="den/2026-12-03.html">čtvrtek 3. prosince 2026</a></li><li><a href="den/2026-12-02.html">středa 2. prosince 2026</a></li><li><a href="den/2026-12-01.html">úterý 1. prosince 2026</a></li><li><a href="den/2026-11-30.html">pondělí 30. listopadu 2026</a></li><li><a href="den/2026-11-29.html">neděle 29. listopadu 2026</a></li><li><a href="den/2026-11-28.html">sobota 28. listopadu 2026</a></li><li><a href="den/2026-11-27.html">pátek 27. listopadu 2026</a></li><li><a href="den/2026-11-26.html">čtvrtek 26. listopadu 2026</a></li><li><a href="den/2026-11-25.html">středa 25. listopadu 2026</a></li><li><a href="den/2026-11-24.html">úterý 24. listopadu 2026</a></li><li><a href="den/2026-11-23.html">pondělí 23. listopadu 2026</a></li><li><a href="den/2026-11-22.html">neděle 22. listopadu 2026</a></li><li><a href="den/2026-11-21.html">sobota 21. listopadu 2026</a></li><li><a href="den/2026-11-20.html">pátek 20. listopadu 2026</a></li><li><a href="den/2026-11-19.html">čtvrtek 19. listopadu 2026</a></li><li><a href="den/2026-11-18.html">středa 18. listopadu 2026</a></li><li><a href="den/2026-11-17.html">úterý 17. listopadu 2026</a></li><li><a href="den/2026-11-16.html">pondělí 16. listopadu 2026</a></li><li><a href="den/2026-11-15.html">neděle 15. listopadu 2026</a></li><li><a href="den/2026-11-14.html">sobota 14. listopadu 2026</a></li><li><a href="den/2026-11-13.html">pátek 13. listopadu 2026</a></li><li><a href="den/2026-11-12.html">čtvrtek 12. listopadu 2026</a></li><li><a href="den/2026-11-11.html">středa 11. listopadu 2026</a></li><li><a href="den/2026-11-10.html">úterý 10. listopadu 2026</a></li><li><a href="den/2026-11-09.html">pondělí 9. listopadu 2026</a></li><li><a href="den/2026-11-08.html">neděle 8. listopadu 2026</a></li><li><a href="den/2026-11-07.html">sobota 7. listopadu 2026</a></li><li><a href="den/2026-11-06.html">pátek 6. listopadu 2026</a></li><li><a href="den/2026-11-05.html">čtvrtek 5. listopadu 2026</a></li><li><a href="den/2026-11-03.html">úterý 3. listopadu 2026</a></li><li><a href="den/2026-10-29.html">čtvrtek 29. října 2026</a></li><li><a href="den/2026-10-28.html">středa 28. října 2026</a></li><li><a href="den/2026-10-27.html">úterý 27. října 2026</a></li><li><a href="den/2026-10-26.html">pondělí 26. října 2026</a></li><li><a href="den/2026-10-25.html">neděle 25. října 2026</a></li><li><a href="den/2026-10-24.html">sobota 24. října 2026</a></li><li><a href="den/2026-10-23.html">pátek 23. října 2026</a></li><li><a href="den/2026-10-21.html">středa 21. října 2026</a></li><li><a href="den/2026-10-20.html">úterý 20. října 2026</a></li><li><a href="den/2026-10-19.html">pondělí 19. října 2026</a></li><li><a href="den/2026-10-18.html">neděle 18. října 2026</a></li><li><a href="den/2026-10-17.html">sobota 17. října 2026</a></li><li><a href="den/2026-10-16.html">pátek 16. října 2026</a></li></ul></main></body></html>
