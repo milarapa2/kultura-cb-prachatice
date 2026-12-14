@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-14",
+ "checked_at": "2026-12-14T07:33:56+01:00",
+ "sources": [
+  {
+   "name": "Městský kalendář Prachatice API",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-12-14&end_date=2026-12-14%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatický zpravodaj",
+   "url": "https://visit.prachatice.eu/",
+   "status": "unavailable"
+  },
+  {
+   "name": "InBudějovice",
+   "url": "https://www.inbudejovice.cz/kalendar-akci",
+   "status": "unavailable"
+  },
+  {
+   "name": "Budějce.cz",
+   "url": "https://www.budejce.cz/kalendar",
+   "status": "ok"
+  },
+  {
+   "name": "Budějcké akce",
+   "url": "https://www.budejckeakce.cz/?date=2026-12-14",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/program",
+   "status": "ok"
+  },
+  {
+   "name": "DK Metropol",
+   "url": "https://www.metropolcb.cz/program-colosseum.html",
+   "status": "ok"
+  },
+  {
+   "name": "Divadlo u Kapličky",
+   "url": "https://divadloukaplicky.cz/program/",
+   "status": "stale"
+  },
+  {
+   "name": "Horká vana",
+   "url": "https://horkavanacb.cz/program/",
+   "status": "unavailable"
+  },
+  {
+   "name": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-14&blok=0",
+   "status": "ok"
+  },
+  {
+   "name": "Českobudějovický advent",
+   "url": "https://ceskobudejovickyadvent.cz/program/",
+   "status": "unavailable"
+  },
+  {
+   "name": "Český rozhlas České Budějovice",
+   "url": "https://budejovice.rozhlas.cz/nerez-lucia-tento-predvanocni-koncert-bude-hudebnim-vrcholem-adventu-u-tri-lvu-9640092",
+   "status": "ok"
+  },
+  {
+   "name": "GoOut České Budějovice",
+   "url": "https://goout.net/cs/ceske-budejovice/akce/lezdyvlkk/",
+   "status": "ok"
+  },
+  {
+   "name": "GoOut Prachatice",
+   "url": "https://goout.net/cs/prachatice/akce/lezwmynkk/",
+   "status": "ok"
+  }
+ ],
+ "events": [
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Radniční vánoční trhy",
+   "venue": "Radnice, náměstí Přemysla Otakara II. 1",
+   "url": "https://www.budejce.cz/kalendar/1160971343-radnicni-vanocni-trhy"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Galerie Nahoře: Jan Kopecký, František Weyda – Česká příroda třikrát jinak",
+   "venue": "Galerie Nahoře, DK Metropol",
+   "url": "https://www.metropolcb.cz/program/divadelni-predstaveni/galerie-nahore-jan-kopecky-frantisek-weyda-ceska-priroda-trikrat-jinak/2500/"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:00",
+   "title": "Nerez & Lucia – adventní koncert",
+   "venue": "Studiový sál Českého rozhlasu České Budějovice, U Tří lvů",
+   "url": "https://budejovice.rozhlas.cz/nerez-lucia-tento-predvanocni-koncert-bude-hudebnim-vrcholem-adventu-u-tri-lvu-9640092"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "19:30",
+   "title": "Vyšší moc",
+   "venue": "Jihočeské divadlo, Na Půdě",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2931-vyssi-moc"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:30",
+   "title": "Arménie – cestovatelská přednáška Dalibora Kalčíka",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "15:20",
+   "title": "Na nové začátky!",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "17:10",
+   "title": "Behemot!",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "09:00",
+   "title": "Kdyby se holubi proměnili ve zlato | PRO ŠKOLY",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-14&blok=0"
+  },
+  {
+   "kind": "Film",
+   "time": "14:30",
+   "title": "Dřevorubec",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-14&blok=0"
+  },
+  {
+   "kind": "Film",
+   "time": "17:00",
+   "title": "Divoký kůň Devítka",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-14&blok=0"
+  },
+  {
+   "kind": "Film",
+   "time": "19:30",
+   "title": "Věčný svit neposkvrněné mysli",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-14&blok=0"
+  }
+ ],
+ "prachatice_events": [
+  {
+   "kind": "Akce",
+   "time": "17:00",
+   "title": "Prosincové saunové ceremoniály a peelingy",
+   "venue": "Saunový svět",
+   "url": "https://visit.prachatice.eu/udalost/prosincove-saunove-ceremonialy-a-peelingy-5/"
+  }
+ ],
+ "weekend_events": [],
+ "limitations": [
+  "Prachatice: chybí měsíční podklad nebo je neplatný (prachatice-2026-12.json: FileNotFoundError).",
+  "InBudějovice: přehled nedává ověřitelný aktuální program; z vloženého Guidle nebyly převzaty položky.",
+  "Divadlo u Kapličky: program nemá ověřitelný aktuální rozpis.",
+  "Horká vana: jednotlivé dnešní instance z veřejných kalendářů ICS nebylo možné jednoznačně ověřit; nezařazeny.",
+  "Českobudějovický advent: program pořadatele není dostupný; jednotlivá vystoupení pódia nezařazena.",
+  "Kotva: ranní projekce v 09:00 je neobvyklá, ale uvedena přesně podle oficiálního programu pro dnešek; určena školním skupinám.",
+  "Pokrytí dnešních akcí není úplné; neověřené jednotlivé programy, výstavy bez dnešní otevírací doby a akce jiných pořadatelů jsou vynechány."
+ ],
+ "news": [],
+ "ai_news": [],
+ "money": {
+  "ono_valid": "10.12.2026",
+  "ono": [
+   {
+    "name": "Dolní Dvořiště - ONO I",
+    "n95": "36,50",
+    "diesel": "38,90"
+   },
+   {
+    "name": "Jindřichův Hradec",
+    "n95": "36,50",
+    "diesel": "38,90"
+   },
+   {
+    "name": "Planá nad Lužnicí",
+    "n95": "36,50",
+    "diesel": "38,90"
+   },
+   {
+    "name": "Podolí u Písku",
+    "n95": "36,50",
+    "diesel": "38,90"
+   }
+  ]
+ }
+}
