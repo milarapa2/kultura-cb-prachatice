@@ -1,0 +1,258 @@
+{
+ "date": "2026-12-15",
+ "checked_at": "2026-12-15T07:25:01+01:00",
+ "sources": [
+  {
+   "name": "Jihočeské divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/program",
+   "status": "ok"
+  },
+  {
+   "name": "DK Metropol",
+   "url": "https://www.metropolcb.cz/program-colosseum.html",
+   "status": "ok"
+  },
+  {
+   "name": "Divadlo u Kapličky",
+   "url": "https://divadloukaplicky.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "Horká vana – veřejné tematické kalendáře",
+   "url": "https://horkavanacb.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "Kino Kafé 7 – renderovaný detailní seznam",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/",
+   "status": "ok"
+  },
+  {
+   "name": "Turistický kalendář České Budějovice",
+   "url": "https://www.budejce.cz/kalendar",
+   "status": "ok"
+  },
+  {
+   "name": "Městský kalendář InBudějovice",
+   "url": "https://www.inbudejovice.cz/kalendar-akci",
+   "status": "unavailable"
+  },
+  {
+   "name": "Budějcké akce",
+   "url": "https://www.budejckeakce.cz/?date=2026-12-15",
+   "status": "ok"
+  },
+  {
+   "name": "ICM České Budějovice",
+   "url": "https://www.icmcb.cz/",
+   "status": "unavailable"
+  },
+  {
+   "name": "GoOut České Budějovice",
+   "url": "https://goout.net/cs/ceske-budejovice/akce/lezdyvlkk/",
+   "status": "ok"
+  },
+  {
+   "name": "GoOut Prachatice",
+   "url": "https://goout.net/cs/prachatice/akce/lezwmynkk/",
+   "status": "ok"
+  },
+  {
+   "name": "Městský kalendář Prachatice API",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-12-15&end_date=2026-12-15%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatický zpravodaj",
+   "url": "https://visit.prachatice.eu/",
+   "status": "unavailable"
+  }
+ ],
+ "events": [
+  {
+   "kind": "Akce",
+   "time": "",
+   "title": "Českobudějovický advent",
+   "venue": "Náměstí Přemysla Otakara II., České Budějovice",
+   "url": "https://www.budejce.cz/kalendar/1160833579-ceskobudejovicky-advent"
+  },
+  {
+   "kind": "Akce",
+   "time": "",
+   "title": "Radniční vánoční trhy",
+   "venue": "Radnice, náměstí Přemysla Otakara II. 1",
+   "url": "https://www.budejce.cz/kalendar/1160971343-radnicni-vanocni-trhy"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "RETROGAMING",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.budejce.cz/kalendar/1313918875-retrogaming"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Advent v Jihočeském muzeu: Nám, nám narodil se",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.budejce.cz/kalendar/1336716915-advent-v-jihoceskem-muzeu"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Česká příroda třikrát jinak – Jan Kopecký a František Weyda",
+   "venue": "Galerie Nahoře, DK Metropol",
+   "url": "https://www.metropolcb.cz/program/divadelni-predstaveni/galerie-nahore-jan-kopecky-frantisek-weyda-ceska-priroda-trikrat-jinak/2500/"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "10:00",
+   "title": "Hej Mistře",
+   "venue": "Budova Jihočeského divadla",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2612-hej-mistre"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "10:00",
+   "title": "Babi Bejvávalo",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/3102-babi-bejvavalo"
+  },
+  {
+   "kind": "Akce",
+   "time": "",
+   "title": "Ukázka vánočních ozdob z přírodních materiálů – Ivana Stará",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.budejce.cz/kalendar/1336716915-advent-v-jihoceskem-muzeu"
+  },
+  {
+   "kind": "Akce",
+   "time": "15:00",
+   "title": "Zámecké trio na Radničních vánočních trzích",
+   "venue": "Radnice, náměstí Přemysla Otakara II. 1",
+   "url": "https://www.budejce.cz/kalendar/1160971343-radnicni-vanocni-trhy"
+  },
+  {
+   "kind": "Film",
+   "time": "15:50",
+   "title": "Dobré vibrace",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "16:30",
+   "title": "Kašpárek a starosta – Divadlo Potulného čajovníka",
+   "venue": "Radnice, náměstí Přemysla Otakara II. 1",
+   "url": "https://www.budejce.cz/kalendar/1160971343-radnicni-vanocni-trhy"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "17:00",
+   "title": "Mikulášská",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2925-mikulasska"
+  },
+  {
+   "kind": "Film",
+   "time": "17:30",
+   "title": "Vyvolený",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "kind": "Film",
+   "time": "17:35",
+   "title": "Milovaný",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "Hej Mistře",
+   "venue": "Budova Jihočeského divadla",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2612-hej-mistre"
+  },
+  {
+   "kind": "Film",
+   "time": "19:30",
+   "title": "Bezúčelné procházky mezi žánry: Česká avantgardní fotografie a film",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "19:30",
+   "title": "Vyšší moc",
+   "venue": "Na Půdě, Jihočeské divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2931-vyssi-moc"
+  },
+  {
+   "kind": "Film",
+   "time": "20:10",
+   "title": "Divoký kůň Devítka",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  }
+ ],
+ "prachatice_events": [
+  {
+   "kind": "Akce",
+   "time": "19:00",
+   "title": "Martina Merisi – Španělsko 3× jinak: Camino, Pyreneje a divoký sever",
+   "venue": "Městské divadlo",
+   "url": "https://visit.prachatice.eu/udalost/martina-merisi-spanelsko-3x-jinak-camino-pyreneje-a-divoky-sever/"
+  },
+  {
+   "kind": "Film",
+   "time": "19:30",
+   "title": "Něco jako rodina",
+   "venue": "Kino Národka",
+   "url": "https://visit.prachatice.eu/udalost/neco-jako-rodina/"
+  }
+ ],
+ "weekend_events": [],
+ "limitations": [
+  "Městský kalendář InBudějovice neukázal bez ochrany ověřitelný dnešní seznam (HTTP 401); z něj nebyly převzaty žádné akce.",
+  "Týdenní přehled ICM České Budějovice nebyl dostupný kvůli chybě TLS; jeho akce nejsou pokryty.",
+  "DK Metropol uvádí 15. 12. NG Vánoční Exhibici 2026, ale bez potvrzeného místa a začátku v konkrétním detailu; nezařazeno.",
+  "Tematické veřejné iCalendar kalendáře Horké vany byly ověřeny včetně X-WR-CALNAME a rozvinutí opakování; na dnešek nevrátily žádnou kulturní položku.",
+  "Prachatice: chybí měsíční podklad nebo je neplatný (prachatice-2026-12.json: FileNotFoundError).",
+  "Přehled nemusí být úplný; další pořadatelé a aktuální výpadky programu mohou změnit pokrytí."
+ ],
+ "news": [],
+ "ai_news": [],
+ "money": {
+  "cnb_date": "14.12.2026",
+  "eur": "24,510",
+  "ono_valid": "14.12.2026",
+  "ono": [
+   {
+    "name": "Dolní Dvořiště - ONO I",
+    "n95": "36,50",
+    "diesel": "38,50"
+   },
+   {
+    "name": "Jindřichův Hradec",
+    "n95": "36,50",
+    "diesel": "38,50"
+   },
+   {
+    "name": "Planá nad Lužnicí",
+    "n95": "36,50",
+    "diesel": "38,50"
+   },
+   {
+    "name": "Podolí u Písku",
+    "n95": "36,50",
+    "diesel": "38,50"
+   }
+  ]
+ }
+}
