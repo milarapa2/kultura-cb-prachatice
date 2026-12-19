@@ -1,0 +1,237 @@
+{
+ "date": "2026-12-19",
+ "checked_at": "2026-12-19T07:25:44+01:00",
+ "sources": [
+  {
+   "name": "Městský kalendář InBudějovice",
+   "url": "https://www.inbudejovice.cz/kalendar-akci",
+   "status": "unavailable"
+  },
+  {
+   "name": "ICM České Budějovice",
+   "url": "http://www.icmcb.cz/",
+   "status": "stale"
+  },
+  {
+   "name": "Budějcké akce",
+   "url": "https://www.budejckeakce.cz/",
+   "status": "ok"
+  },
+  {
+   "name": "Turistický kalendář Budějce",
+   "url": "https://www.budejce.cz/kalendar",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/program",
+   "status": "ok"
+  },
+  {
+   "name": "DK Metropol",
+   "url": "https://www.metropolcb.cz/program-colosseum.html",
+   "status": "ok"
+  },
+  {
+   "name": "Divadlo u Kapličky",
+   "url": "https://divadloukaplicky.cz/program/",
+   "status": "stale"
+  },
+  {
+   "name": "Horká vana – program a veřejný iCalendar Pohádkovana",
+   "url": "https://horkavanacb.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/",
+   "status": "ok"
+  },
+  {
+   "name": "GoOut – jednotlivé detaily koncertů",
+   "url": "https://goout.net/cs/ceske-budejovice/akce/lezdyvlkk/",
+   "status": "ok"
+  },
+  {
+   "name": "Městský kalendář Prachatice API",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-12-19&end_date=2026-12-19%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatický zpravodaj",
+   "url": "https://visit.prachatice.eu/",
+   "status": "unavailable"
+  }
+ ],
+ "events": [
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "RETROGAMING",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.budejce.cz/kalendar/1313918875-retrogaming"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Advent v Jihočeském muzeu – Nám, nám narodil se",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.budejce.cz/kalendar/1336716915-advent-v-jihoceskem-muzeu"
+  },
+  {
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "Českobudějovický advent 2026",
+   "venue": "Náměstí Přemysla Otakara II.",
+   "url": "https://www.budejce.cz/kalendar/1160833579-ceskobudejovicky-advent"
+  },
+  {
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "Pohádkovaná aneb pohádky pro děti v Horké vaně",
+   "venue": "Horká vana, Česká 222/7",
+   "url": "https://horkavanacb.cz/program/"
+  },
+  {
+   "kind": "Film",
+   "time": "10:00",
+   "title": "Vánoční sen",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "kind": "Film",
+   "time": "13:15",
+   "title": "Santova kouzelná dílna",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "14:15",
+   "title": "Zvířátka a Vánoce",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "kind": "Film",
+   "time": "14:40",
+   "title": "Láska nebeská",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "15:45",
+   "title": "Santova kouzelná dílna",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "17:00",
+   "title": "Ježíšek Superstar",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2702-jezisek-superstar"
+  },
+  {
+   "kind": "Film",
+   "time": "17:10",
+   "title": "Duna: Část třetí",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "17:15",
+   "title": "Duna: Část třetí",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/film/duna-cast-treti/"
+  },
+  {
+   "kind": "Akce",
+   "time": "18:00",
+   "title": "Vánoce se strejdou Xavim",
+   "venue": "Žižkárna, Žižkova 28",
+   "url": "https://goout.net/cs/vanoce-se-strejdou-xavim/szireqy/"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "18:00",
+   "title": "Lazebník sevillský",
+   "venue": "Budova Jihočeského divadla",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2708-lazebnik-sevillsky"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:00",
+   "title": "FACE TOur FACE: Rybičky 48 + Koblížci",
+   "venue": "KD Gerbera, Mánesova 1803/3A",
+   "url": "https://goout.net/cs/face-tour-face-rybicky-48+host-koblizci/szsoify/"
+  },
+  {
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Duna: Část třetí",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  }
+ ],
+ "prachatice_events": [
+  {
+   "kind": "Akce",
+   "time": "13:00",
+   "title": "Aprés – ski: Bar na Knížecí",
+   "venue": "Knížecí pivovar Prachatice",
+   "url": "https://visit.prachatice.eu/udalost/apres-ski-bar-na-knizeci-2/"
+  },
+  {
+   "kind": "Akce",
+   "time": "17:00",
+   "title": "Prosincové saunové ceremoniály a peelingy",
+   "venue": "Saunový svět",
+   "url": "https://visit.prachatice.eu/udalost/prosincove-saunove-ceremonialy-a-peelingy-6/"
+  }
+ ],
+ "weekend_events": [],
+ "limitations": [
+  "Městský web InBudějovice nezobrazuje ověřitelný dnešní kalendář; iframe Guidle nebyl použit.",
+  "ICM ČB nezveřejňuje dostupný aktuální týdenní přehled; program Divadla u Kapličky je zastaralý. Pokrytí nemusí být úplné.",
+  "Prachatice: chybí měsíční podklad nebo je neplatný (prachatice-2026-12.json: FileNotFoundError).",
+  "Výstavy s nedoloženou sobotní otevírací dobou byly vynechány; dopolední představení Ježíšek Superstar v 10:00 je zrušeno."
+ ],
+ "news": [],
+ "ai_news": [],
+ "money": {
+  "cnb_date": "18.12.2026",
+  "eur": "24,500",
+  "ono_valid": "16.12.2026",
+  "ono": [
+   {
+    "name": "Dolní Dvořiště - ONO I",
+    "n95": "35,90",
+    "diesel": "37,50"
+   },
+   {
+    "name": "Jindřichův Hradec",
+    "n95": "35,90",
+    "diesel": "37,50"
+   },
+   {
+    "name": "Planá nad Lužnicí",
+    "n95": "35,90",
+    "diesel": "37,50"
+   },
+   {
+    "name": "Podolí u Písku",
+    "n95": "35,90",
+    "diesel": "37,50"
+   }
+  ]
+ }
+}
