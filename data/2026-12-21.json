@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-21",
+ "checked_at": "2026-12-21T07:25:55+01:00",
+ "sources": [
+  {
+   "name": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?dni=vse",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/program?date=2026-12-21",
+   "status": "ok"
+  },
+  {
+   "name": "DK Metropol",
+   "url": "https://www.metropolcb.cz/program-colosseum.html",
+   "status": "ok"
+  },
+  {
+   "name": "Divadlo u Kapličky",
+   "url": "https://divadloukaplicky.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "Horká vana",
+   "url": "https://horkavanacb.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "Turistický kalendář ČB",
+   "url": "https://www.budejce.cz/kalendar",
+   "status": "ok"
+  },
+  {
+   "name": "Budějcké akce",
+   "url": "https://www.budejckeakce.cz/",
+   "status": "ok"
+  },
+  {
+   "name": "InBudějovice – kalendář",
+   "url": "https://www.inbudejovice.cz/kalendar-akci",
+   "status": "unavailable"
+  },
+  {
+   "name": "GoOut České Budějovice",
+   "url": "https://goout.net/cs/ceske-budejovice/akce/lezdyvlkk/",
+   "status": "ok"
+  },
+  {
+   "name": "Alšova jihočeská galerie",
+   "url": "https://www.ajg.cz/vstupne-a-oteviraci-doba.html",
+   "status": "ok"
+  },
+  {
+   "name": "Českobudějovický advent",
+   "url": "https://ceskobudejovickyadvent.cz/events/2026-12-21/",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské muzeum – otevírací doba",
+   "url": "https://www.muzeumcb.cz/navstivte-nas/oteviraci-doba/",
+   "status": "ok"
+  },
+  {
+   "name": "Městský kalendář Prachatice API",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-12-21&end_date=2026-12-21%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatický zpravodaj",
+   "url": "https://visit.prachatice.eu/",
+   "status": "unavailable"
+  }
+ ],
+ "events": [
+  {
+   "kind": "Film",
+   "time": "13:30",
+   "title": "Angry Birds ve filmu 3 – předpremiéra",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "14:30",
+   "title": "Návrat do neznámé země",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?dni=vse"
+  },
+  {
+   "kind": "Film",
+   "time": "15:20",
+   "title": "Ebenezer: Vánoční koleda",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "17:00",
+   "title": "Mikulášská",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2925-mikulasska"
+  },
+  {
+   "kind": "Film",
+   "time": "17:00",
+   "title": "Duna: Část třetí",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?dni=vse"
+  },
+  {
+   "kind": "Film",
+   "time": "17:30",
+   "title": "Duna: Část třetí",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Akce",
+   "time": "18:00",
+   "title": "White Strings – vánoční smyčcový koncert",
+   "venue": "Střecha Budějc, náměstí Přemysla Otakara II.",
+   "url": "https://strechabudejc.cz/21-12-smyccovy-kvartet-vanocni-koncert/"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "Stromy umírají vstoje aneb ŽIVOT je KRÁSNÝ",
+   "venue": "Divadelní sál DK Metropol",
+   "url": "https://www.metropolcb.cz/program/divadelni-predstaveni/alejandro-cason-stromy-umiraji-vstoje-aneb-zivot-je-krasny/2422/"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:30",
+   "title": "Vánoční koncert v katedrále sv. Mikuláše",
+   "venue": "Katedrála sv. Mikuláše",
+   "url": "https://www.jihoceskedivadlo.cz/porad/3152-vanocni-koncert-v-katedrale-sv-mikulase"
+  },
+  {
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Láska nebeská",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?dni=vse"
+  },
+  {
+   "kind": "Film",
+   "time": "20:15",
+   "title": "Divoký kůň Devítka",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  }
+ ],
+ "prachatice_events": [],
+ "weekend_events": [],
+ "limitations": [
+  "Pokrytí kulturních programů nemusí být úplné; InBudějovice dnes nezobrazilo ověřitelný kalendář (přesměrování na úvod a vložený Guidle).",
+  "Prachatice: chybí měsíční podklad nebo je neplatný (prachatice-2026-12.json: FileNotFoundError).",
+  "Výstavy nebyly zařazeny bez spolehlivě ověřeného přístupu právě dnes."
+ ],
+ "news": [],
+ "ai_news": [],
+ "money": {
+  "cnb_date": "18.12.2026",
+  "eur": "24,500",
+  "ono_valid": "16.12.2026",
+  "ono": [
+   {
+    "name": "Dolní Dvořiště - ONO I",
+    "n95": "35,90",
+    "diesel": "37,50"
+   },
+   {
+    "name": "Jindřichův Hradec",
+    "n95": "35,90",
+    "diesel": "37,50"
+   },
+   {
+    "name": "Planá nad Lužnicí",
+    "n95": "35,90",
+    "diesel": "37,50"
+   },
+   {
+    "name": "Podolí u Písku",
+    "n95": "35,90",
+    "diesel": "37,50"
+   }
+  ]
+ }
+}
