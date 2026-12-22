@@ -1,0 +1,194 @@
+{
+ "date": "2026-12-22",
+ "checked_at": "2026-12-22T07:32:18+01:00",
+ "sources": [
+  {
+   "name": "Kino Kafé 7 – renderovaný detailní program (Europe/Prague)",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva – detaily filmů",
+   "url": "https://www.biografkotva.cz/",
+   "status": "ok"
+  },
+  {
+   "name": "Českobudějovický advent – program",
+   "url": "https://ceskobudejovickyadvent.cz/",
+   "status": "ok"
+  },
+  {
+   "name": "Budejce.cz – turistický kalendář",
+   "url": "https://www.budejce.cz/kalendar",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/program",
+   "status": "ok"
+  },
+  {
+   "name": "DK Metropol",
+   "url": "https://www.metropolcb.cz/program-colosseum.html",
+   "status": "ok"
+  },
+  {
+   "name": "Divadlo u Kapličky",
+   "url": "https://divadloukaplicky.cz/program/",
+   "status": "stale"
+  },
+  {
+   "name": "Horká vana – program",
+   "url": "https://horkavanacb.cz/program/",
+   "status": "unavailable"
+  },
+  {
+   "name": "InBudějovice – kalendář",
+   "url": "https://www.inbudejovice.cz/kalendar-akci",
+   "status": "unavailable"
+  },
+  {
+   "name": "Budějcké akce",
+   "url": "https://www.budejckeakce.cz/",
+   "status": "ok"
+  },
+  {
+   "name": "AJG – otevírací doba",
+   "url": "https://www.ajg.cz/vstupne-a-oteviraci-doba.html",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské muzeum",
+   "url": "https://www.jihoceskemuzeum.cz/",
+   "status": "unavailable"
+  },
+  {
+   "name": "Městský kalendář Prachatice API",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-12-22&end_date=2026-12-22%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatický zpravodaj",
+   "url": "https://visit.prachatice.eu/",
+   "status": "unavailable"
+  }
+ ],
+ "events": [
+  {
+   "kind": "Film",
+   "time": "13:40",
+   "title": "Hexe: Magický svět",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "15:45",
+   "title": "Dobré vibrace",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "17:30",
+   "title": "Já, Rocky",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Duna: Část třetí",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "16:00",
+   "title": "Kameňákovi",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/film/kamenakovi/"
+  },
+  {
+   "kind": "Film",
+   "time": "18:00",
+   "title": "Comédie-Française",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/film/comedie-francaise/"
+  },
+  {
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Vrána",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/film/vrana/"
+  },
+  {
+   "kind": "Akce",
+   "time": "16:00",
+   "title": "Prohlídka Kendeho vily – Jan Ciglbauer",
+   "venue": "Kendeho vila, Otakarova 9",
+   "url": "https://www.budejce.cz/kalendar/1342554720-prohlidka-kendeho-vily-jan-ciglbauer"
+  },
+  {
+   "kind": "Akce",
+   "time": "17:00",
+   "title": "DRC",
+   "venue": "Adventní pódium, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/drc/"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:00",
+   "title": "Felix Slováček st. – Hvězdný host",
+   "venue": "Adventní pódium, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/felix-slovacek-st-hvezdny-host/"
+  }
+ ],
+ "prachatice_events": [
+  {
+   "kind": "Akce",
+   "time": "19:00",
+   "title": "Česká mše vánoční",
+   "venue": "Společenský sál Národního domu",
+   "url": "https://visit.prachatice.eu/udalost/ceska-mse-vanocni-3/"
+  }
+ ],
+ "weekend_events": [],
+ "limitations": [
+  "Pokrytí není úplné: městský kalendář InBudějovice nepředložil ověřitelné položky pro dnešek; z Guidle nic nedovozováno.",
+  "Horká vana: přímý program vracel HTTP 401; z veřejných kalendářů se nepodařilo jednoznačně ověřit dnešní položku.",
+  "Divadlo u Kapličky zveřejňuje na načtené programové stránce jen starý rozpis z roku 2023.",
+  "Jihočeské muzeum: otevírací dobu a konkrétní dnešní výstavy nebylo možné jednoznačně ověřit; výstavy bez potvrzení dnešního otevření vynechány.",
+  "Prachatice: chybí měsíční podklad nebo je neplatný (prachatice-2026-12.json: FileNotFoundError)."
+ ],
+ "news": [],
+ "ai_news": [],
+ "money": {
+  "cnb_date": "21.12.2026",
+  "eur": "24,490",
+  "ono_valid": "16.12.2026",
+  "ono": [
+   {
+    "name": "Dolní Dvořiště - ONO I",
+    "n95": "35,90",
+    "diesel": "37,50"
+   },
+   {
+    "name": "Jindřichův Hradec",
+    "n95": "35,90",
+    "diesel": "37,50"
+   },
+   {
+    "name": "Planá nad Lužnicí",
+    "n95": "35,90",
+    "diesel": "37,50"
+   },
+   {
+    "name": "Podolí u Písku",
+    "n95": "35,90",
+    "diesel": "37,50"
+   }
+  ]
+ }
+}
