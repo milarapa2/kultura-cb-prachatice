@@ -124,7 +124,7 @@ b.forEach(function(x){x.addEventListener('click',function(){show(x.dataset.t,tru
 document.querySelectorAll('a.tile[href^="#"]').forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();var q=a.getAttribute('href').slice(1).split(':');show(q[0],true);
 var t=q[1]&&document.getElementById(q[1]);(t||document.querySelector('.tabs')).scrollIntoView({behavior:'smooth',block:'start'})})});
 
-var h=location.hash.slice(1),s=null;try{s=localStorage.getItem('tab')}catch(e){}show(h||s||b[0].dataset.t)})();</script><script>(function(){document.querySelectorAll('.chart svg[data-c]').forEach(function(svg){var c;try{c=JSON.parse(svg.dataset.c)}catch(e){return}
+var h=location.hash.slice(1),s=null;try{s=localStorage.getItem('tab')}catch(e){}var hq=h.split(':');show(hq[0]||s||b[0].dataset.t);var ht=hq[1]&&document.getElementById(hq[1]);if(ht)setTimeout(function(){ht.scrollIntoView({block:'start'})},60)})();</script><script>(function(){document.querySelectorAll('.chart svg[data-c]').forEach(function(svg){var c;try{c=JSON.parse(svg.dataset.c)}catch(e){return}
 var tip=svg.parentNode.querySelector('.tip'),xh=svg.querySelector('.xh'),hit=svg.querySelector('.hit'),NS='http://www.w3.org/2000/svg',dots=c.s.map(function(s){
 var d=document.createElementNS(NS,'circle');d.setAttribute('r',5);d.setAttribute('fill',s.c);d.setAttribute('stroke','var(--card)');d.setAttribute('stroke-width',2);d.style.display='none';svg.appendChild(d);return d});
 function fmt(v){return v==null?'–':v.toFixed(c.dec).replace('.',',')}
