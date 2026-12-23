@@ -405,29 +405,29 @@
  "news": [],
  "ai_news": [],
  "money": {
-  "cnb_date": "22.12.2026",
-  "eur": "24,435",
-  "ono_valid": "16.12.2026",
+  "cnb_date": "23.12.2026",
+  "eur": "24,470",
+  "ono_valid": "23.12.2026",
   "ono": [
    {
     "name": "Dolní Dvořiště - ONO I",
-    "n95": "35,90",
-    "diesel": "37,50"
+    "n95": "36,50",
+    "diesel": "37,90"
    },
    {
     "name": "Jindřichův Hradec",
-    "n95": "35,90",
-    "diesel": "37,50"
+    "n95": "36,50",
+    "diesel": "37,90"
    },
    {
     "name": "Planá nad Lužnicí",
-    "n95": "35,90",
-    "diesel": "37,50"
+    "n95": "36,50",
+    "diesel": "37,90"
    },
    {
     "name": "Podolí u Písku",
-    "n95": "35,90",
-    "diesel": "37,50"
+    "n95": "36,50",
+    "diesel": "37,90"
    }
   ]
  }
