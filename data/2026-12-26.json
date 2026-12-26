@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-26",
+ "checked_at": "2026-12-26T07:28:47+01:00",
+ "sources": [
+  {
+   "name": "Městský kalendář Prachatice API",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-12-26&end_date=2026-12-26%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatický zpravodaj",
+   "url": "https://visit.prachatice.eu/",
+   "status": "unavailable"
+  },
+  {
+   "name": "InBudějovice",
+   "url": "https://www.inbudejovice.cz/kalendar-akci",
+   "status": "unavailable"
+  },
+  {
+   "name": "ICM ČB",
+   "url": "https://www.icmcb.cz/",
+   "status": "stale"
+  },
+  {
+   "name": "Budějce.cz",
+   "url": "https://www.budejce.cz/kalendar",
+   "status": "ok"
+  },
+  {
+   "name": "Budějcké akce",
+   "url": "https://www.budejckeakce.cz/",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/program",
+   "status": "ok"
+  },
+  {
+   "name": "DK Metropol",
+   "url": "https://www.metropolcb.cz/program-colosseum.html",
+   "status": "ok"
+  },
+  {
+   "name": "Divadlo U Kapličky",
+   "url": "https://divadloukaplicky.cz/program/",
+   "status": "stale"
+  },
+  {
+   "name": "Horká vana",
+   "url": "https://horkavanacb.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "GoOut ČB",
+   "url": "https://goout.net/cs/ceske-budejovice/akce/lezdyvlkk/",
+   "status": "ok"
+  },
+  {
+   "name": "GoOut Prachatice",
+   "url": "https://goout.net/cs/prachatice/akce/lezwmynkk/",
+   "status": "ok"
+  },
+  {
+   "name": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-26&blok=0",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské muzeum",
+   "url": "https://www.muzeumcb.cz/navstivte-nas/oteviraci-doba/",
+   "status": "ok"
+  },
+  {
+   "name": "AJG",
+   "url": "https://www.ajg.cz/",
+   "status": "ok"
+  },
+  {
+   "name": "Českobudějovický advent",
+   "url": "https://ceskobudejovickyadvent.cz/event/reprodukovana-hudba-5/",
+   "status": "ok"
+  },
+  {
+   "name": "Highway 61",
+   "url": "http://club-highway61.cz/udalost/satisfucktion/?instance_id=700",
+   "status": "ok"
+  },
+  {
+   "name": "Žižkárna",
+   "url": "https://program.zizkarna.cz/382",
+   "status": "ok"
+  }
+ ],
+ "events": [
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Nám, nám narodil se",
+   "venue": "Jihočeské muzeum, Dukelská 1, České Budějovice",
+   "url": "https://www.muzeumcb.cz/program/vystavy/nam-nam-narodil-se-vanocni-vystava-a-doprovodny-program.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Doplňky krásy a elegance",
+   "venue": "Jihočeské muzeum, Dukelská 1, České Budějovice",
+   "url": "https://www.muzeumcb.cz/program/vystavy/doplnky-krasy-a-elegance.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Hřibovité houby v jižních Čechách",
+   "venue": "Jihočeské muzeum, Dukelská 1, České Budějovice",
+   "url": "https://www.muzeumcb.cz/program/vystavy/hribovite-houby-v-jiznich-cechach.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Očima, srdcem, rukama",
+   "venue": "Jihočeské muzeum, Dukelská 1, České Budějovice",
+   "url": "https://www.muzeumcb.cz/program/vystavy/ocima-srdcem-rukama.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "RETROGAMING | Počátky osobních počítačů u nás",
+   "venue": "Jihočeské muzeum, Dukelská 1, České Budějovice",
+   "url": "https://www.muzeumcb.cz/program/vystavy/retrogaming-pocatky-osobnich-pocitacu-u-nas.html"
+  },
+  {
+   "kind": "Film",
+   "time": "16:30",
+   "title": "Angry Birds ve filmu 3",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-26&blok=0"
+  },
+  {
+   "kind": "Film",
+   "time": "18:30",
+   "title": "Louskáček",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-26&blok=0"
+  },
+  {
+   "kind": "Akce",
+   "time": "19:30",
+   "title": "Satisfucktion Unplugged",
+   "venue": "Highway 61 Jazz & Blues Club, České Budějovice",
+   "url": "http://club-highway61.cz/udalost/satisfucktion/?instance_id=700"
+  },
+  {
+   "kind": "Akce",
+   "time": "21:30",
+   "title": "† MIDNIGHT CULT †",
+   "venue": "Žižkárna, Žižkova tř. 171/28, České Budějovice",
+   "url": "https://program.zizkarna.cz/382"
+  }
+ ],
+ "prachatice_events": [
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Štěpánský ponor",
+   "venue": "Požární nádrž ve Starých Prachaticích",
+   "url": "https://visit.prachatice.eu/udalost/stepansky-ponor/"
+  },
+  {
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "Štěpánský běh Prachatice",
+   "venue": "Městský stadion Prachatice",
+   "url": "https://visit.prachatice.eu/udalost/stepansky-beh-prachatice-2/"
+  },
+  {
+   "kind": "Akce",
+   "time": "18:00",
+   "title": "Vánoční veselice",
+   "venue": "Kralova vila",
+   "url": "https://visit.prachatice.eu/udalost/vanocni-veselice/"
+  }
+ ],
+ "weekend_events": [],
+ "limitations": [
+  "Prachatice: chybí měsíční podklad nebo je neplatný (prachatice-2026-12.json: FileNotFoundError).",
+  "InBudějovice: přesměrování na úvod a vložený Guidle bez ověřitelného dnešního programu.",
+  "ICM ČB: dohledané týdenní tipy jsou historické; Divadlo u Kapličky má starší program.",
+  "Kino Kafé 7 uvádí 24.–26. 12. zavřeno; žádná dnešní projekce nebyla v renderovaném detailu ověřena.",
+  "Wortnerův dům má 24.–26. 12. zavřeno; galerie Nahoře se běžně otevírá po–pá. Adventní pódium a kluziště mají uveden jen vícedenní interval, nikoli doložené dnešní otevření, proto vynecháno.",
+  "Pokrytí ostatních míst nemusí být úplné; prázdný program neprokazuje, že se dnes nic dalšího nekoná."
+ ],
+ "news": [],
+ "ai_news": [],
+ "money": {
+  "cnb_date": "23.12.2026",
+  "eur": "24,470",
+  "ono_valid": "23.12.2026",
+  "ono": [
+   {
+    "name": "Dolní Dvořiště - ONO I",
+    "n95": "36,50",
+    "diesel": "37,90"
+   },
+   {
+    "name": "Jindřichův Hradec",
+    "n95": "36,50",
+    "diesel": "37,90"
+   },
+   {
+    "name": "Planá nad Lužnicí",
+    "n95": "36,50",
+    "diesel": "37,90"
+   },
+   {
+    "name": "Podolí u Písku",
+    "n95": "36,50",
+    "diesel": "37,90"
+   }
+  ]
+ }
+}
