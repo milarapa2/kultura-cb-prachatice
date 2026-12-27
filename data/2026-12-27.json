@@ -1,0 +1,914 @@
+{
+ "date": "2026-12-27",
+ "checked_at": "2026-12-27T07:55:14+01:00",
+ "sources": [
+  {
+   "name": "Městský kalendář Prachatice API",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-12-27&end_date=2026-12-27%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatický zpravodaj",
+   "url": "https://visit.prachatice.eu/",
+   "status": "unavailable"
+  },
+  {
+   "name": "InBudějovice",
+   "url": "https://www.inbudejovice.cz/kalendar-akci",
+   "status": "unavailable"
+  },
+  {
+   "name": "ICM ČB",
+   "url": "https://www.icmcb.cz/",
+   "status": "stale"
+  },
+  {
+   "name": "Budějce.cz",
+   "url": "https://www.budejce.cz/kalendar",
+   "status": "ok"
+  },
+  {
+   "name": "Budějcké akce",
+   "url": "https://www.budejckeakce.cz/",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/program",
+   "status": "ok"
+  },
+  {
+   "name": "DK Metropol",
+   "url": "https://www.metropolcb.cz/program-colosseum.html",
+   "status": "ok"
+  },
+  {
+   "name": "Divadlo U Kapličky",
+   "url": "https://divadloukaplicky.cz/program/",
+   "status": "stale"
+  },
+  {
+   "name": "Horká vana",
+   "url": "https://horkavanacb.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0",
+   "status": "unavailable"
+  },
+  {
+   "name": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-27&blok=0",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské muzeum",
+   "url": "https://www.muzeumcb.cz/navstivte-nas/oteviraci-doba/",
+   "status": "ok"
+  },
+  {
+   "name": "AJG",
+   "url": "https://www.ajg.cz/vstupne-a-oteviraci-doba.html",
+   "status": "ok"
+  },
+  {
+   "name": "Českobudějovický advent",
+   "url": "https://ceskobudejovickyadvent.cz/event/reprodukovana-hudba-5/",
+   "status": "ok"
+  },
+  {
+   "name": "GoOut ČB – pouze k hledání",
+   "url": "https://goout.net/cs/ceske-budejovice/akce/lezdyvlkk/",
+   "status": "ok"
+  },
+  {
+   "name": "Metropol",
+   "url": "https://www.metropolcb.cz/program/vsechny-akce/A/",
+   "status": "ok"
+  },
+  {
+   "name": "Divadlo u Kapličky – vlastní program",
+   "url": "https://divadloukaplicky.cz/program/",
+   "status": "stale"
+  },
+  {
+   "name": "DS J. K. Tyl – pořadatel v Kapličce",
+   "url": "https://dsjktylcb.cz/2026/12/30/",
+   "status": "ok"
+  },
+  {
+   "name": "Alšova jihočeská galerie – Wortnerův dům",
+   "url": "https://www.ajg.cz/vstupne-a-oteviraci-doba.html",
+   "status": "ok"
+  },
+  {
+   "name": "Dům umění – rekonstrukce",
+   "url": "https://dumumenicb.cz/vystavy/",
+   "status": "ok"
+  },
+  {
+   "name": "Českobudějovický advent – pořadatel",
+   "url": "https://ceskobudejovickyadvent.cz/events/",
+   "status": "ok"
+  },
+  {
+   "name": "Turistický kalendář Budějce",
+   "url": "https://www.budejce.cz/kalendar",
+   "status": "ok"
+  },
+  {
+   "name": "GoOut – jen vyhledávání",
+   "url": "https://goout.net/cs/ceske-budejovice/akce/lezdyvlkk/",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatice API týden 2026-12-28",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-12-28&end_date=2026-12-28%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatice API týden 2026-12-29",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-12-29&end_date=2026-12-29%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatice API týden 2026-12-30",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-12-30&end_date=2026-12-30%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatice API týden 2026-12-31",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-12-31&end_date=2026-12-31%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatice API týden 2027-01-01",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2027-01-01&end_date=2027-01-01%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatice API týden 2027-01-02",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2027-01-02&end_date=2027-01-02%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatice API týden 2027-01-03",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2027-01-03&end_date=2027-01-03%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva 2026-12-28",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-28&blok=0",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva 2026-12-29",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-29&blok=0",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva 2026-12-30",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-30&blok=0",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva 2027-01-02",
+   "url": "https://www.biografkotva.cz/?datum=2027-01-02&blok=0",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva 2027-01-03",
+   "url": "https://www.biografkotva.cz/?datum=2027-01-03&blok=0",
+   "status": "ok"
+  }
+ ],
+ "events": [
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Nám, nám narodil se",
+   "venue": "Jihočeské muzeum, Dukelská 1, České Budějovice",
+   "url": "https://www.muzeumcb.cz/program/vystavy/nam-nam-narodil-se-vanocni-vystava-a-doprovodny-program.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Doplňky krásy a elegance",
+   "venue": "Jihočeské muzeum, Dukelská 1, České Budějovice",
+   "url": "https://www.muzeumcb.cz/program/vystavy/doplnky-krasy-a-elegance.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Hřibovité houby v jižních Čechách",
+   "venue": "Jihočeské muzeum, Dukelská 1, České Budějovice",
+   "url": "https://www.muzeumcb.cz/program/vystavy/hribovite-houby-v-jiznich-cechach.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Očima, srdcem, rukama",
+   "venue": "Jihočeské muzeum, Dukelská 1, České Budějovice",
+   "url": "https://www.muzeumcb.cz/program/vystavy/ocima-srdcem-rukama.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "RETROGAMING | Počátky osobních počítačů u nás",
+   "venue": "Jihočeské muzeum, Dukelská 1, České Budějovice",
+   "url": "https://www.muzeumcb.cz/program/vystavy/retrogaming-pocatky-osobnich-pocitacu-u-nas.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "Michal Cimala | Achát F1",
+   "venue": "AJG, Wortnerův dům, U Černé věže 22",
+   "url": "https://www.ajg.cz/probihajici-vystavy/michal-cimala-achat-f1.html"
+  },
+  {
+   "kind": "Film",
+   "time": "15:30",
+   "title": "Hurvínkova cesta do Tramtárie",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-27&blok=0"
+  },
+  {
+   "kind": "Film",
+   "time": "16:45",
+   "title": "Avengers: Doomsday",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-27&blok=0"
+  },
+  {
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Bulvár",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-27&blok=0"
+  }
+ ],
+ "prachatice_events": [
+  {
+   "kind": "Akce",
+   "time": "16:00",
+   "title": "Klarinetový soubor Prachatice",
+   "venue": "Kostel sv. Anny na Libínském Sedle",
+   "url": "https://visit.prachatice.eu/udalost/klarinetovy-soubor-prachatice-2/"
+  }
+ ],
+ "weekend_events": [],
+ "week_events": [
+  {
+   "day": "2026-12-28",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "Michal Cimala | Achát F1",
+   "venue": "AJG, Wortnerův dům, U Černé věže 22",
+   "url": "https://www.ajg.cz/probihajici-vystavy/michal-cimala-achat-f1.html"
+  },
+  {
+   "day": "2026-12-28",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "15:30",
+   "title": "Wildwood: Tajemství zakázaného lesa",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-28&blok=0"
+  },
+  {
+   "day": "2026-12-28",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "17:00",
+   "title": "Verneovka",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2701-verneovka"
+  },
+  {
+   "day": "2026-12-28",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "18:00",
+   "title": "Domovina",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-28&blok=0"
+  },
+  {
+   "day": "2026-12-28",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "Výstřely na Broadwayi",
+   "venue": "Pavilon Z – Výstaviště",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2922-vystrely-na-broadwayi"
+  },
+  {
+   "day": "2026-12-28",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Club Kid",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-28&blok=0"
+  },
+  {
+   "day": "2026-12-29",
+   "city": "Prachatice",
+   "kind": "Akce",
+   "time": "18:00",
+   "title": "Česká mše vánoční",
+   "venue": "Kostel sv. Jakuba",
+   "url": "https://visit.prachatice.eu/udalost/ceska-mse-vanocni-4/"
+  },
+  {
+   "day": "2026-12-29",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Doplňky krásy a elegance",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/doplnky-krasy-a-elegance.html"
+  },
+  {
+   "day": "2026-12-29",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Hřibovité houby v jižních Čechách",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/hribovite-houby-v-jiznich-cechach.html"
+  },
+  {
+   "day": "2026-12-29",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Nám, nám narodil se (vánoční výstava a doprovodný program)",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/nam-nam-narodil-se-vanocni-vystava-a-doprovodny-program.html"
+  },
+  {
+   "day": "2026-12-29",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Očima, srdcem, rukama",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/ocima-srdcem-rukama.html"
+  },
+  {
+   "day": "2026-12-29",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "RETROGAMING | Počátky osobních počítačů u nás",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/retrogaming-pocatky-osobnich-pocitacu-u-nas.html"
+  },
+  {
+   "day": "2026-12-29",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "Michal Cimala | Achát F1",
+   "venue": "AJG, Wortnerův dům, U Černé věže 22",
+   "url": "https://www.ajg.cz/probihajici-vystavy/michal-cimala-achat-f1.html"
+  },
+  {
+   "day": "2026-12-29",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "15:00",
+   "title": "Karneval na ledě se SUPERHRDINY",
+   "venue": "Adventní náměstí, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/karneval-na-lede-se-superhrdiny/"
+  },
+  {
+   "day": "2026-12-29",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "15:45",
+   "title": "Kocour v klobouku",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-29&blok=0"
+  },
+  {
+   "day": "2026-12-29",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "17:00",
+   "title": "RAPsodie",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2927-rapsodie"
+  },
+  {
+   "day": "2026-12-29",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "18:00",
+   "title": "Poslední kapsář v New Yorku",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-29&blok=0"
+  },
+  {
+   "day": "2026-12-29",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "Výstřely na Broadwayi",
+   "venue": "Pavilon Z – Výstaviště",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2922-vystrely-na-broadwayi"
+  },
+  {
+   "day": "2026-12-29",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Monty Pythonův smysl života",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-29&blok=0"
+  },
+  {
+   "day": "2026-12-30",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Doplňky krásy a elegance",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/doplnky-krasy-a-elegance.html"
+  },
+  {
+   "day": "2026-12-30",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Hřibovité houby v jižních Čechách",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/hribovite-houby-v-jiznich-cechach.html"
+  },
+  {
+   "day": "2026-12-30",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Nám, nám narodil se (vánoční výstava a doprovodný program)",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/nam-nam-narodil-se-vanocni-vystava-a-doprovodny-program.html"
+  },
+  {
+   "day": "2026-12-30",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Očima, srdcem, rukama",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/ocima-srdcem-rukama.html"
+  },
+  {
+   "day": "2026-12-30",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "RETROGAMING | Počátky osobních počítačů u nás",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/retrogaming-pocatky-osobnich-pocitacu-u-nas.html"
+  },
+  {
+   "day": "2026-12-30",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "Michal Cimala | Achát F1",
+   "venue": "AJG, Wortnerův dům, U Černé věže 22",
+   "url": "https://www.ajg.cz/probihajici-vystavy/michal-cimala-achat-f1.html"
+  },
+  {
+   "day": "2026-12-30",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "10:00",
+   "title": "GaGa",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2703-gaga"
+  },
+  {
+   "day": "2026-12-30",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "15:00",
+   "title": "Pohádky tisíce a jedné noci",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-30&blok=0"
+  },
+  {
+   "day": "2026-12-30",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "17:00",
+   "title": "Spider-Man: (Zbrusu) Zbrusu nový den",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-30&blok=0"
+  },
+  {
+   "day": "2026-12-30",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "Přes přísný zákaz dotýká se sněhu",
+   "venue": "Divadlo u Kapličky",
+   "url": "https://dsjktylcb.cz/aktualni-program/pres-prisny-zakaz-dotyka-se-snehu-2/"
+  },
+  {
+   "day": "2026-12-30",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "Výstřely na Broadwayi",
+   "venue": "Pavilon Z – Výstaviště",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2922-vystrely-na-broadwayi"
+  },
+  {
+   "day": "2026-12-30",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Villeneuve: Zrození šampióna",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-30&blok=0"
+  },
+  {
+   "day": "2026-12-31",
+   "city": "Prachatice",
+   "kind": "Akce",
+   "time": "23:00",
+   "title": "Vítání nového roku",
+   "venue": "Pergola u hasičské nádrže ve Starých Prachaticích",
+   "url": "https://visit.prachatice.eu/udalost/vitani-noveho-roku/"
+  },
+  {
+   "day": "2026-12-31",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Doplňky krásy a elegance",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/doplnky-krasy-a-elegance.html"
+  },
+  {
+   "day": "2026-12-31",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Hřibovité houby v jižních Čechách",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/hribovite-houby-v-jiznich-cechach.html"
+  },
+  {
+   "day": "2026-12-31",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Nám, nám narodil se (vánoční výstava a doprovodný program)",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/nam-nam-narodil-se-vanocni-vystava-a-doprovodny-program.html"
+  },
+  {
+   "day": "2026-12-31",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Očima, srdcem, rukama",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/ocima-srdcem-rukama.html"
+  },
+  {
+   "day": "2026-12-31",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "RETROGAMING | Počátky osobních počítačů u nás",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/retrogaming-pocatky-osobnich-pocitacu-u-nas.html"
+  },
+  {
+   "day": "2026-12-31",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "Michal Cimala | Achát F1",
+   "venue": "AJG, Wortnerův dům, U Černé věže 22",
+   "url": "https://www.ajg.cz/probihajici-vystavy/michal-cimala-achat-f1.html"
+  },
+  {
+   "day": "2026-12-31",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "SILVESTR kolem Samsona",
+   "venue": "Adventní náměstí, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/silvestr-kolem-samsovy-kasny/"
+  },
+  {
+   "day": "2026-12-31",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "10:00",
+   "title": "Stalo se…?",
+   "venue": "KD Slávie Black Box",
+   "url": "https://www.jihoceskedivadlo.cz/porad/3101-stalo-se"
+  },
+  {
+   "day": "2026-12-31",
+   "city": "České Budějovice",
+   "kind": "Divadlo",
+   "time": "17:00",
+   "title": "Výstřely na Broadwayi",
+   "venue": "Pavilon Z – Výstaviště",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2922-vystrely-na-broadwayi"
+  },
+  {
+   "day": "2027-01-01",
+   "city": "Prachatice",
+   "kind": "Akce",
+   "time": "17:30",
+   "title": "Novoroční ohňostroj",
+   "venue": "bývalé škvárové hřiště",
+   "url": "https://visit.prachatice.eu/udalost/novorocni-ohnostroj/"
+  },
+  {
+   "day": "2027-01-01",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Doplňky krásy a elegance",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/doplnky-krasy-a-elegance.html"
+  },
+  {
+   "day": "2027-01-01",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Hřibovité houby v jižních Čechách",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/hribovite-houby-v-jiznich-cechach.html"
+  },
+  {
+   "day": "2027-01-01",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Nám, nám narodil se (vánoční výstava a doprovodný program)",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/nam-nam-narodil-se-vanocni-vystava-a-doprovodny-program.html"
+  },
+  {
+   "day": "2027-01-01",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Očima, srdcem, rukama",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/ocima-srdcem-rukama.html"
+  },
+  {
+   "day": "2027-01-01",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "RETROGAMING | Počátky osobních počítačů u nás",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/retrogaming-pocatky-osobnich-pocitacu-u-nas.html"
+  },
+  {
+   "day": "2027-01-01",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "15:00",
+   "title": "Novoroční projev zástupce města",
+   "venue": "Adventní náměstí, náměstí Přemysla Otakara II.",
+   "url": "https://ceskobudejovickyadvent.cz/event/novorocni-projev-zastupce-mesta/"
+  },
+  {
+   "day": "2027-01-02",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Doplňky krásy a elegance",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/doplnky-krasy-a-elegance.html"
+  },
+  {
+   "day": "2027-01-02",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Hřibovité houby v jižních Čechách",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/hribovite-houby-v-jiznich-cechach.html"
+  },
+  {
+   "day": "2027-01-02",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Nám, nám narodil se (vánoční výstava a doprovodný program)",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/nam-nam-narodil-se-vanocni-vystava-a-doprovodny-program.html"
+  },
+  {
+   "day": "2027-01-02",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Očima, srdcem, rukama",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/ocima-srdcem-rukama.html"
+  },
+  {
+   "day": "2027-01-02",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "RETROGAMING | Počátky osobních počítačů u nás",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/retrogaming-pocatky-osobnich-pocitacu-u-nas.html"
+  },
+  {
+   "day": "2027-01-02",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "Michal Cimala | Achát F1",
+   "venue": "AJG, Wortnerův dům, U Černé věže 22",
+   "url": "https://www.ajg.cz/probihajici-vystavy/michal-cimala-achat-f1.html"
+  },
+  {
+   "day": "2027-01-02",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "16:00",
+   "title": "Máma a Táta jsou Boží",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2027-01-02&blok=0"
+  },
+  {
+   "day": "2027-01-02",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "18:00",
+   "title": "Poslední kapsář v New Yorku",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2027-01-02&blok=0"
+  },
+  {
+   "day": "2027-01-02",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Papírový tygr",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2027-01-02&blok=0"
+  },
+  {
+   "day": "2027-01-03",
+   "city": "Prachatice",
+   "kind": "Akce",
+   "time": "17:00",
+   "title": "Tříkrálový koncert",
+   "venue": "Galerie Dolní brána",
+   "url": "https://visit.prachatice.eu/udalost/trikralovy-koncert-3/"
+  },
+  {
+   "day": "2027-01-03",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Doplňky krásy a elegance",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/doplnky-krasy-a-elegance.html"
+  },
+  {
+   "day": "2027-01-03",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Hřibovité houby v jižních Čechách",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/hribovite-houby-v-jiznich-cechach.html"
+  },
+  {
+   "day": "2027-01-03",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Nám, nám narodil se (vánoční výstava a doprovodný program)",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/nam-nam-narodil-se-vanocni-vystava-a-doprovodny-program.html"
+  },
+  {
+   "day": "2027-01-03",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Očima, srdcem, rukama",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/ocima-srdcem-rukama.html"
+  },
+  {
+   "day": "2027-01-03",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "RETROGAMING | Počátky osobních počítačů u nás",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/retrogaming-pocatky-osobnich-pocitacu-u-nas.html"
+  },
+  {
+   "day": "2027-01-03",
+   "city": "České Budějovice",
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "Michal Cimala | Achát F1",
+   "venue": "AJG, Wortnerův dům, U Černé věže 22",
+   "url": "https://www.ajg.cz/probihajici-vystavy/michal-cimala-achat-f1.html"
+  },
+  {
+   "day": "2027-01-03",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "15:45",
+   "title": "Hexe: Magický svět",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2027-01-03&blok=0"
+  },
+  {
+   "day": "2027-01-03",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "18:00",
+   "title": "Na nové začátky!",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2027-01-03&blok=0"
+  },
+  {
+   "day": "2027-01-03",
+   "city": "České Budějovice",
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Já, Rocky",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2027-01-03&blok=0"
+  }
+ ],
+ "limitations": [
+  "Prachatice: chybí měsíční podklad nebo je neplatný (prachatice-2026-12.json: FileNotFoundError).",
+  "InBudějovice: přesměrování na úvod a vložený Guidle bez ověřitelného konkrétního programu.",
+  "ICM ČB: dohledané týdenní tipy jsou historické; Divadlo u Kapličky má starší program.",
+  "Kino Kafé 7: dnešní ani budoucí projekce nebyly ověřeny v renderovaných detailních řádcích; žádné se neuvádějí.",
+  "Adventní pódium a kluziště mají uveden jen vícedenní interval, nikoli potvrzené otevření právě dnes; vynecháno.",
+  "Pokrytí dnešního programu nemusí být úplné; prázdný program neprokazuje, že se nic dalšího nekoná.",
+  "Prachatice: přednačtená položka je v Libínském Sedle, nikoli v centru Prachatic; přenesena beze změny podle pravidla pro denní podklad.",
+  "Týden: Není to úplný soupis všech kulturních akcí ve městě; jsou zařazeny jen položky s doloženým datem, časem a místem v programu pořadatele.",
+  "Týden: Kaplička má na vlastní stránce programu staré položky z roku 2023; představení 30. 12. je ověřeno na webu hrajícího souboru DS J. K. Tyl.",
+  "Týden: U Galerie Nahoře jsou na detailu pouze pravidelné hodiny Po–Pá 9:00–17:00, nikoliv výslovná potvrzení pro 28.–30. 12.; případná mimořádná uzavírka nelze vyloučit.",
+  "Týden: U adventních položek Sára Milfajtová a Krasobruslařské vystoupení chybí na detailu místo konání; bez domýšlení nebyly zařazeny.",
+  "Týden: Výstavy v muzeu jsou 28. 12. (pondělí) zavřeny; 31. 12. mají jen 9:00–13:00 a 1. 1. 9:00–17:30. AJG Wortnerův dům má 31. 12. jen 10:00–15:00 a 1. 1. zavřeno. Schéma week_events obsahuje pouze čas začátku/otevření, nikoliv konec.",
+  "Týden: GoOut sloužil jen pro hledání kandidátů, nikoli pro konečné ověření.",
+  "Týden: Kino Kafé 7 v renderovaném detailním seznamu nezobrazilo ověřitelné řádky jednotlivých projekcí; filmy z tohoto kina byly vynechány.",
+  "Týden: Galerie Nahoře má jen pravidelné Po–Pá hodiny bez potvrzení svátečního provozu 28.–30. 12.; výstava byla vynechána.",
+  "Týden: Prachatický tištěný zpravodaj pro prosinec 2026 a leden 2027 není na serveru, proto lze uvést jen ověřené položky živého městského API; vícedenní výstavy mimo den začátku nemusí být zachyceny.",
+  "Týden: Městský kalendář InBudějovice nelze pro konkrétní akce ověřit; soupis nemusí být úplný."
+ ],
+ "news": [],
+ "ai_news": [],
+ "money": {
+  "cnb_date": "23.12.2026",
+  "eur": "24,470",
+  "ono_valid": "23.12.2026",
+  "ono": [
+   {
+    "name": "Dolní Dvořiště - ONO I",
+    "n95": "36,50",
+    "diesel": "37,90"
+   },
+   {
+    "name": "Jindřichův Hradec",
+    "n95": "36,50",
+    "diesel": "37,90"
+   },
+   {
+    "name": "Planá nad Lužnicí",
+    "n95": "36,50",
+    "diesel": "37,90"
+   },
+   {
+    "name": "Podolí u Písku",
+    "n95": "36,50",
+    "diesel": "37,90"
+   }
+  ]
+ }
+}
