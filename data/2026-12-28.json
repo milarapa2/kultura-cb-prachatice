@@ -1,0 +1,212 @@
+{
+ "date": "2026-12-28",
+ "checked_at": "2026-12-28T07:28:15+01:00",
+ "sources": [
+  {
+   "name": "Městský kalendář Prachatice API",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-12-28&end_date=2026-12-28%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatický zpravodaj",
+   "url": "https://visit.prachatice.eu/",
+   "status": "unavailable"
+  },
+  {
+   "name": "InBudějovice",
+   "url": "https://www.inbudejovice.cz/kalendar-akci",
+   "status": "unavailable"
+  },
+  {
+   "name": "ICM ČB",
+   "url": "https://www.icmcb.cz/",
+   "status": "stale"
+  },
+  {
+   "name": "Budějce.cz",
+   "url": "https://www.budejce.cz/kalendar",
+   "status": "ok"
+  },
+  {
+   "name": "Budějcké akce",
+   "url": "https://www.budejckeakce.cz/",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/program",
+   "status": "ok"
+  },
+  {
+   "name": "DK Metropol",
+   "url": "https://www.metropolcb.cz/program-colosseum.html",
+   "status": "ok"
+  },
+  {
+   "name": "Divadlo u Kapličky",
+   "url": "https://divadloukaplicky.cz/program/",
+   "status": "stale"
+  },
+  {
+   "name": "Horká vana – veřejné ICS kalendáře",
+   "url": "https://horkavanacb.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-28&blok=0",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské muzeum – otevírací doba",
+   "url": "https://www.muzeumcb.cz/navstivte-nas/oteviraci-doba/",
+   "status": "ok"
+  },
+  {
+   "name": "AJG Wortnerův dům",
+   "url": "https://www.ajg.cz/vstupne-a-oteviraci-doba.html",
+   "status": "ok"
+  },
+  {
+   "name": "GoOut ČB – pouze k hledání",
+   "url": "https://goout.net/cs/ceske-budejovice/akce/lezdyvlkk/",
+   "status": "ok"
+  },
+  {
+   "name": "GoOut Prachatice – pouze k hledání",
+   "url": "https://goout.net/cs/prachatice/akce/lezwmynkk/",
+   "status": "ok"
+  }
+ ],
+ "events": [
+  {
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "Michal Cimala | Achát F1",
+   "venue": "AJG, Wortnerův dům, U Černé věže 22",
+   "url": "https://www.ajg.cz/probihajici-vystavy/michal-cimala-achat-f1.html"
+  },
+  {
+   "kind": "Film",
+   "time": "13:15",
+   "title": "Hexe: Magický svět",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "15:20",
+   "title": "Ebenezer: Vánoční koleda",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "15:30",
+   "title": "Wildwood: Tajemství zakázaného lesa",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-28&blok=0"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "17:00",
+   "title": "Verneovka",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2701-verneovka"
+  },
+  {
+   "kind": "Film",
+   "time": "17:30",
+   "title": "Duna: Část třetí",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "18:00",
+   "title": "Domovina",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-28&blok=0"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "Výstřely na Broadwayi",
+   "venue": "Pavilon Z – Výstaviště",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2922-vystrely-na-broadwayi"
+  },
+  {
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Club Kid",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-28&blok=0"
+  },
+  {
+   "kind": "Film",
+   "time": "20:20",
+   "title": "Papírový tygr - PŘEDPREMIÉRA",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  }
+ ],
+ "prachatice_events": [
+  {
+   "kind": "Akce",
+   "time": "08:30",
+   "title": "Hradní cestou",
+   "venue": "Křišťanovický rybník – Hrad Hus",
+   "url": "https://visit.prachatice.eu/udalost/hradni-cestou/"
+  },
+  {
+   "kind": "Akce",
+   "time": "17:00",
+   "title": "Prosincové saunové ceremoniály a peelingy",
+   "venue": "Saunový svět",
+   "url": "https://visit.prachatice.eu/udalost/prosincove-saunove-ceremonialy-a-peelingy-7/"
+  }
+ ],
+ "weekend_events": [],
+ "limitations": [
+  "Prachatice: chybí měsíční podklad nebo je neplatný (prachatice-2026-12.json: FileNotFoundError).",
+  "Prachatice: položka Hradní cestou je u Křišťanovického rybníka mimo město; přenesena beze změny z dnešního přednačteného podkladu, nikoli potvrzena jako akce ve městě.",
+  "InBudějovice: přesměrování na úvod a vložený Guidle bez ověřitelného konkrétního programu.",
+  "ICM ČB: dohledané týdenní tipy jsou historické; Divadlo u Kapličky má starší program.",
+  "Jihočeské muzeum má dnes zavřeno; intervalové výstavy nebyly zařazeny. Adventní trhy mají pouze interval akce bez potvrzení dnešního otevření; vynechány.",
+  "Pokrytí dnešního programu nemusí být úplné; prázdný program jednotlivých míst neprokazuje, že se nic dalšího nekoná."
+ ],
+ "news": [],
+ "ai_news": [],
+ "money": {
+  "cnb_date": "23.12.2026",
+  "eur": "24,470",
+  "ono_valid": "23.12.2026",
+  "ono": [
+   {
+    "name": "Dolní Dvořiště - ONO I",
+    "n95": "36,50",
+    "diesel": "37,90"
+   },
+   {
+    "name": "Jindřichův Hradec",
+    "n95": "36,50",
+    "diesel": "37,90"
+   },
+   {
+    "name": "Planá nad Lužnicí",
+    "n95": "36,50",
+    "diesel": "37,90"
+   },
+   {
+    "name": "Podolí u Písku",
+    "n95": "36,50",
+    "diesel": "37,90"
+   }
+  ]
+ }
+}
