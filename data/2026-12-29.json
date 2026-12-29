@@ -1,0 +1,254 @@
+{
+ "date": "2026-12-29",
+ "checked_at": "2026-12-29T07:28:47+01:00",
+ "sources": [
+  {
+   "name": "Městský kalendář Prachatice API",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2026-12-29&end_date=2026-12-29%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatický zpravodaj",
+   "url": "https://visit.prachatice.eu/",
+   "status": "unavailable"
+  },
+  {
+   "name": "InBudějovice",
+   "url": "https://www.inbudejovice.cz/kalendar-akci",
+   "status": "unavailable"
+  },
+  {
+   "name": "ICM ČB",
+   "url": "https://www.icmcb.cz/",
+   "status": "stale"
+  },
+  {
+   "name": "Budějce.cz",
+   "url": "https://www.budejce.cz/kalendar",
+   "status": "ok"
+  },
+  {
+   "name": "Budějcké akce",
+   "url": "https://www.budejckeakce.cz/",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/program",
+   "status": "ok"
+  },
+  {
+   "name": "DK Metropol",
+   "url": "https://www.metropolcb.cz/program-colosseum.html",
+   "status": "ok"
+  },
+  {
+   "name": "Divadlo u Kapličky",
+   "url": "https://divadloukaplicky.cz/program/",
+   "status": "stale"
+  },
+  {
+   "name": "Horká vana – veřejné ICS kalendáře",
+   "url": "https://horkavanacb.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-29&blok=0",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské muzeum",
+   "url": "https://www.muzeumcb.cz/navstivte-nas/oteviraci-doba/",
+   "status": "ok"
+  },
+  {
+   "name": "AJG Wortnerův dům",
+   "url": "https://www.ajg.cz/vstupne-a-oteviraci-doba.html",
+   "status": "ok"
+  },
+  {
+   "name": "Českobudějovický advent",
+   "url": "https://ceskobudejovickyadvent.cz/",
+   "status": "ok"
+  },
+  {
+   "name": "GoOut ČB – pouze k hledání",
+   "url": "https://goout.net/cs/ceske-budejovice/akce/lezdyvlkk/",
+   "status": "ok"
+  }
+ ],
+ "events": [
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Doplňky krásy a elegance",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/doplnky-krasy-a-elegance.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Hřibovité houby v jižních Čechách",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/hribovite-houby-v-jiznich-cechach.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "RETROGAMING | Počátky osobních počítačů u nás",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/retrogaming-pocatky-osobnich-pocitacu-u-nas.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Očima, srdcem, rukama",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/ocima-srdcem-rukama.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Nám, nám narodil se",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/nam-nam-narodil-se-vanocni-vystava-a-doprovodny-program.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "Michal Cimala | Achát F1",
+   "venue": "AJG, Wortnerův dům, U Černé věže 22",
+   "url": "https://www.ajg.cz/probihajici-vystavy/michal-cimala-achat-f1.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "10:00",
+   "title": "Českobudějovický advent – občerstvení, kluziště a atrakce",
+   "venue": "náměstí Přemysla Otakara II., České Budějovice",
+   "url": "https://ceskobudejovickyadvent.cz/"
+  },
+  {
+   "kind": "Film",
+   "time": "13:30",
+   "title": "Jumanji: Velký útěk",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "15:45",
+   "title": "Já, Rocky",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "15:45",
+   "title": "Kocour v klobouku",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-29&blok=0"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "17:00",
+   "title": "RAPsodie",
+   "venue": "Malé divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2927-rapsodie"
+  },
+  {
+   "kind": "Film",
+   "time": "18:00",
+   "title": "Poslední kapsář v New Yorku",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-29&blok=0"
+  },
+  {
+   "kind": "Film",
+   "time": "18:10",
+   "title": "Dobré vibrace",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Divadlo",
+   "time": "19:00",
+   "title": "Výstřely na Broadwayi",
+   "venue": "Pavilon Z – Výstaviště",
+   "url": "https://www.jihoceskedivadlo.cz/porad/2922-vystrely-na-broadwayi"
+  },
+  {
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Duna: Část třetí",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Monty Pythonův smysl života",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2026-12-29&blok=0"
+  }
+ ],
+ "prachatice_events": [
+  {
+   "kind": "Akce",
+   "time": "09:30",
+   "title": "Odpočinková cesta z Prachatic do Prachatic vlakem",
+   "venue": "Prachatice – Číčenice- Strakonice – Volary",
+   "url": "https://visit.prachatice.eu/udalost/odpocinkova-cesta-z-prachatic-do-prachatic-vlakem/"
+  },
+  {
+   "kind": "Akce",
+   "time": "18:00",
+   "title": "Česká mše vánoční",
+   "venue": "Kostel sv. Jakuba",
+   "url": "https://visit.prachatice.eu/udalost/ceska-mse-vanocni-4/"
+  }
+ ],
+ "weekend_events": [],
+ "limitations": [
+  "Prachatice: chybí měsíční podklad nebo je neplatný (prachatice-2026-12.json: FileNotFoundError).",
+  "Prachatice: vlakový výlet vede i mimo město; položka přenesena beze změny z dnešního přednačteného podkladu.",
+  "InBudějovice: přesměrování na úvod a vložený Guidle bez ověřitelného konkrétního programu.",
+  "ICM ČB: dohledané týdenní tipy jsou historické; Divadlo u Kapličky má starší program.",
+  "Českobudějovický advent: denní blok programu je zastaralý (ukazuje 27. 12.), proto jsou zahrnuty jen oficiálně uvedené každodenní provozy 24. 12.–6. 1.",
+  "Pokrytí dnešního programu nemusí být úplné; prázdný program jednotlivých míst neprokazuje, že se nic dalšího nekoná."
+ ],
+ "news": [],
+ "ai_news": [],
+ "money": {
+  "cnb_date": "28.12.2026",
+  "eur": "24,520",
+  "ono_valid": "23.12.2026",
+  "ono": [
+   {
+    "name": "Dolní Dvořiště - ONO I",
+    "n95": "36,50",
+    "diesel": "37,90"
+   },
+   {
+    "name": "Jindřichův Hradec",
+    "n95": "36,50",
+    "diesel": "37,90"
+   },
+   {
+    "name": "Planá nad Lužnicí",
+    "n95": "36,50",
+    "diesel": "37,90"
+   },
+   {
+    "name": "Podolí u Písku",
+    "n95": "36,50",
+    "diesel": "37,90"
+   }
+  ]
+ }
+}
