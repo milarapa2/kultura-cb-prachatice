@@ -1,0 +1,233 @@
+{
+ "date": "2027-01-02",
+ "checked_at": "2027-01-02T07:34:58+01:00",
+ "sources": [
+  {
+   "name": "Jihočeské muzeum a otevírací doba",
+   "url": "https://www.muzeumcb.cz/navstivte-nas/pobocky/jihoceske-muzeum-1/oteviraci-doba-4/",
+   "status": "ok"
+  },
+  {
+   "name": "Českobudějovický advent",
+   "url": "https://ceskobudejovickyadvent.cz/events/2027-01-02/",
+   "status": "ok"
+  },
+  {
+   "name": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0",
+   "status": "ok"
+  },
+  {
+   "name": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2027-01-02&blok=0",
+   "status": "ok"
+  },
+  {
+   "name": "InBudějovice",
+   "url": "https://www.inbudejovice.cz/kalendar-akci",
+   "status": "unavailable"
+  },
+  {
+   "name": "Turistický kalendář ČB",
+   "url": "https://www.budejce.cz/kalendar",
+   "status": "ok"
+  },
+  {
+   "name": "Jihočeské divadlo",
+   "url": "https://www.jihoceskedivadlo.cz/program",
+   "status": "ok"
+  },
+  {
+   "name": "DK Metropol",
+   "url": "https://www.metropolcb.cz/program-colosseum.html",
+   "status": "ok"
+  },
+  {
+   "name": "Divadlo u Kapličky",
+   "url": "https://divadloukaplicky.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "Horká vana, veřejné kalendáře",
+   "url": "https://horkavanacb.cz/program/",
+   "status": "ok"
+  },
+  {
+   "name": "Budějcké akce",
+   "url": "https://www.budejckeakce.cz/",
+   "status": "ok"
+  },
+  {
+   "name": "ICM České Budějovice",
+   "url": "http://www.icmcb.cz/",
+   "status": "stale"
+  },
+  {
+   "name": "GoOut České Budějovice",
+   "url": "https://goout.net/cs/ceske-budejovice/akce/lezdyvlkk/",
+   "status": "ok"
+  },
+  {
+   "name": "Městský kalendář Prachatice API",
+   "url": "https://visit.prachatice.eu/wp-json/tribe/events/v1/events?start_date=2027-01-02&end_date=2027-01-02%2023:59&per_page=100",
+   "status": "ok"
+  },
+  {
+   "name": "Prachatický zpravodaj",
+   "url": "https://visit.prachatice.eu/",
+   "status": "unavailable"
+  }
+ ],
+ "events": [
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Nám, nám narodil se",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/nam-nam-narodil-se-vanocni-vystava-a-doprovodny-program.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "RETROGAMING | Počátky osobních počítačů u nás",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/retrogaming-pocatky-osobnich-pocitacu-u-nas.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Očima, srdcem, rukama",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/ocima-srdcem-rukama.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Doplňky krásy a elegance",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/doplnky-krasy-a-elegance.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "09:00",
+   "title": "Hřibovité houby v jižních Čechách",
+   "venue": "Jihočeské muzeum, Dukelská 1",
+   "url": "https://www.muzeumcb.cz/program/vystavy/hribovite-houby-v-jiznich-cechach.html"
+  },
+  {
+   "kind": "Akce",
+   "time": "",
+   "title": "Rozzářené adventní pódium a kluziště",
+   "venue": "Adventní náměstí, náměstí Přemysla Otakara II., České Budějovice",
+   "url": "https://ceskobudejovickyadvent.cz/event/reprodukovana-hudba-7/"
+  },
+  {
+   "kind": "Akce",
+   "time": "14:00",
+   "title": "Úniková hra – Operace útěk",
+   "venue": "nám. Přemysla Otakara II. 79/21, České Budějovice",
+   "url": "https://www.budejce.cz/kalendar/1342554663-unikova-hra-operace-utek"
+  },
+  {
+   "kind": "Akce",
+   "time": "16:00",
+   "title": "Úniková hra – Operace útěk",
+   "venue": "nám. Přemysla Otakara II. 79/21, České Budějovice",
+   "url": "https://www.budejce.cz/kalendar/1342554663-unikova-hra-operace-utek"
+  },
+  {
+   "kind": "Film",
+   "time": "13:55",
+   "title": "Angry Birds ve filmu 3",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "15:50",
+   "title": "Lajna - konečně film! - PŘEDPREMIÉRA",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "17:55",
+   "title": "Lajna - konečně film! - PŘEDPREMIÉRA",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Duna: Část třetí",
+   "venue": "Kino Kafé 7",
+   "url": "https://www.kinokafe7.cz/?filterIndex=0"
+  },
+  {
+   "kind": "Film",
+   "time": "16:00",
+   "title": "Máma a Táta jsou Boží",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2027-01-02&blok=0"
+  },
+  {
+   "kind": "Film",
+   "time": "18:00",
+   "title": "Poslední kapsář v New Yorku",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2027-01-02&blok=0"
+  },
+  {
+   "kind": "Film",
+   "time": "20:00",
+   "title": "Papírový tygr",
+   "venue": "Biograf Kotva",
+   "url": "https://www.biografkotva.cz/?datum=2027-01-02&blok=0"
+  }
+ ],
+ "prachatice_events": [
+  {
+   "kind": "Akce",
+   "time": "17:00",
+   "title": "Lednové saunové ceremoniály a peelingy",
+   "venue": "Saunový svět",
+   "url": "https://visit.prachatice.eu/udalost/lednove-saunove-ceremonialy-a-peelingy/"
+  }
+ ],
+ "weekend_events": [],
+ "limitations": [
+  "Prachatice: chybí měsíční podklad nebo je neplatný (prachatice-2027-01.json: FileNotFoundError).",
+  "InBudějovice: kalendář přesměrovává na úvod a vložený Guidle neposkytl ověřitelný program; tento zdroj nepokrývám.",
+  "ICM ČB: týdenní kulturní přehled pro dnešní datum nebyl dohledatelný; zdroj je zastaralý.",
+  "Úplnost pokrytí všech kulturních míst není zaručena; neověřené položky nebyly zařazeny."
+ ],
+ "news": [],
+ "ai_news": [],
+ "money": {
+  "cnb_date": "31.12.2026",
+  "eur": "24,500",
+  "ono_valid": "23.12.2026",
+  "ono": [
+   {
+    "name": "Dolní Dvořiště - ONO I",
+    "n95": "36,50",
+    "diesel": "37,90"
+   },
+   {
+    "name": "Jindřichův Hradec",
+    "n95": "36,50",
+    "diesel": "37,90"
+   },
+   {
+    "name": "Planá nad Lužnicí",
+    "n95": "36,50",
+    "diesel": "37,90"
+   },
+   {
+    "name": "Podolí u Písku",
+    "n95": "36,50",
+    "diesel": "37,90"
+   }
+  ]
+ }
+}
